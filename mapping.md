@@ -94,8 +94,27 @@ to the method. Result should look like that :
         profiles.put(Profile.BLOOD_PRESSURE, new BloodPressureCompositionConverter());
         profiles.put(Profile.BODY_TEMP, new BodyTemperatureCompositionConverter());
 ```
-
-
+ 4. create the class BodyTemperatureCompositionConverter in fhir-bridge-poc/src/main/java/org/ehrbase/fhirbridge/ehr/converter/
+ 5. this class needs to implement the Resource class and the Composition class e.g.:
+```Java
+public class BodyTemperatureCompositionConverter implements CompositionConverter<KoerpertemperaturComposition, Observation>
+``` 
+ 6. the CompositionConverter interface has two methods that needs to be set for each mappings that is done, the toComposition and fromComposition methods. The first one mapps fhir into the openEHR composition, the latter one the composition into fhir. In our example the method toComposition would look something like that:
+```Java
+@Override
+    public KoerpertemperaturComposition toComposition(Observation observation) { 
+     // your mapping code
+    // return the mapped KoerpertemperaturComposition of Koerpertemperatur
+   }
+```
+and fromComposition:
+```Java
+   @Override
+    public Observation fromComposition(KoerpertemperaturComposition composition) {
+     //your mapping code
+    // return the mapped Observation of body temp
+  }
+```
 
 ### 4. Designing the mapping
   1. download the following [graphic](https://drive.google.com/file/d/1naGVhto6efWfF2sDoO86pYTnaUiiMq3J/view)
