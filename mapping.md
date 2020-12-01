@@ -78,11 +78,19 @@ Furthermore the url contained as the second parameter is found in your fhir JSON
     },
 ```
 
-### 4. Design your mapping
 
-### 5. programming your mapping
 
-### 6. Testing your mappings
+### 4. Designing the mapping
+  1. Go to Simplifier and open the resource you want to map again (not the example !) e.g. [body temp](https://simplifier.net/forschungsnetzcovid-19/bodytemperature)
+  2. now check which fields have to be contained (cardinality of 1 to 1) 
+  3. compare these fields to the ones of the temnplate  
+  4. open draw.io
+  5. open the file 
+  6. design your mappings 
+
+### 5. Programming your mappings
+
+### 6. Test your mappings
 add example also as explained in
 related [#42](https://github.com/ehrbase/fhir-bridge-poc/issues/42)
 
