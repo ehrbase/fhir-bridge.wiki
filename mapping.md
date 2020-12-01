@@ -134,7 +134,7 @@ and fromComposition:
   6. add this value mappings to the grapic (see examples, also in the left top corner is a legend)
  
 ### 5. Programming your mappings
-
+In the next step the mapping needs to be implemented in the CompositionConverter. 
 
 ### 6. Test your mappings
 add example also as explained in
