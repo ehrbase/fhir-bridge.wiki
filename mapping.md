@@ -62,8 +62,13 @@ To add a mapping to the fhir-bridge, the routing for the input has to be defined
 
 #### 3a. Adding the fhir profile to the profile Enum
   1. open `fhir-bridge-poc/src/main/org/ehrbase/fhir-bridge/config/profile`
-  2. add the line ```BODY_TEMP(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature"),``` to the `public enum profile`, above the last profile initialization e.g. :
+  2. add the line 
+```Java 
+BODY_TEMP(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature"),
+``` to the `public enum profile`, above the last profile initialization e.g. :
 ```Java
+public enum Profile {
+    PATIENT(Patient.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/Patient"),
     BODY_TEMP(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature"),
     BODY_WEIGHT(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-weight");
 ```
