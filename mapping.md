@@ -37,7 +37,7 @@ To later test the implemented mapping, an example of the profile also needs to b
   3. click on the Example and Download it as JSON
   4. Open the JSON and search for the value of the field `¨resourceType¨`, in this case it is a **Observation**
   5. Move it to fhir-bridge-poc/src/test/resources/**Observation**
-  6. rename it to `create-body-temp.json`
+  6. rename it to `create-body-temp.json` (create-your-fhir-resource)
 
 
   
