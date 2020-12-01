@@ -79,7 +79,7 @@ Furthermore the url contained as the second parameter is found in your fhir JSON
 ```
 
 #### 3b. Adding the profile to the routing of camel
- 1. open fhirbridge-poc/src/main/org/ehrbase/fhirbridge/ehr/converter/CompositionConverterResolver.java
+ 1. open ```fhirbridge-poc/src/main/org/ehrbase/fhirbridge/ehr/converter/CompositionConverterResolver.java```
  2. go to the method afterPropertiesSet()
  3. add 
 ```Java
