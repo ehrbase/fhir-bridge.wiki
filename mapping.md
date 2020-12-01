@@ -85,7 +85,7 @@ Furthermore the url contained as the second parameter is found in your fhir JSON
 
 ### 5. Testing your mappings
 add example also as explained in
-related ehrbase/fhir-bridge-poc/#42
+related #42
 
 
 
