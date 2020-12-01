@@ -1,6 +1,6 @@
 ## Setup 
 
-### Create new branch
+### 1. Create a new branch
 Each change to the FHIR bridge should have a ticket created, explaining the change. Create a new feature branch with
 ticket number like: `feature/123_awesome_new_feature`, where `123` stands for the issue number
 ```
