@@ -63,7 +63,12 @@ The initial routing is already done, only some two classes need to be edited to 
 
 #### Adding the fhir profile to the profile Enum
   1. open `fhir-bridge-poc/src/main/org/ehrbase/fhir-bridge/config/profile`
-  2. add ```BODY_TEMP(Observation.class, "http://hl7.org/fhir/StructureDefinition/bodytemp"),```, dont forget the last ENUM has to end with `;` !
+  2. add the line ```BODY_TEMP(Observation.class, "http://hl7.org/fhir/StructureDefinition/bodytemp"),``` to the `public enum profile`, above the last profile initialization e.g. :
+```
+    BODY_TEMP(Observation.class, "http://hl7.org/fhir/StructureDefinition/bodytemp"), #this is what you have to enter
+    BODY_WEIGHT(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-weight");
+```
+
 
 
 ### 4. programming your mapping
