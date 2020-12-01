@@ -66,15 +66,15 @@ To add a mapping to the fhir-bridge, the routing for the input has to be defined
 ```Java 
 BODY_TEMP(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature"),
 ```
-to the enum class like in the example:
+to the enum class e.g.:
 ```Java
 public enum Profile {
     PATIENT(Patient.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/Patient"),
     BODY_TEMP(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature"),
     BODY_WEIGHT(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-weight");
 ```
-The values entered here depends on the values of the Profile you want to map, in case of our example, body temperature is a Observation. This may vary depending on the resourceType of your fhir resource!
-Furthermore the url contained as the second parameter is found in your fhir JSON example within the JSON object meta e.g.:
+The values entered here derive from your fhir resource you want to map. In case of our example, body temperature is a Observation. This may vary depending on the resourceType of your fhir resource!
+The URL contained as the second parameter is found in your fhir JSON example within the JSON object meta e.g.:
 ```Javascript
 "meta": {
         "profile":  [
