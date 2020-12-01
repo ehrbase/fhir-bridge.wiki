@@ -65,7 +65,8 @@ To add a mapping to the fhir-bridge, the routing for the input has to be defined
   2. add the line 
 ```Java 
 BODY_TEMP(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature"),
-``` to the `public enum profile`, above the last profile initialization e.g. :
+```
+to the enum class like in the example:
 ```Java
 public enum Profile {
     PATIENT(Patient.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/Patient"),
