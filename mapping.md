@@ -85,7 +85,7 @@ Furthermore the url contained as the second parameter is found in your fhir JSON
   2.  open [draw.io](www.draw.io)
   3. import the graphic  (file -> open from -> device)
   4. Go to Simplifier and open the resource you want to map (not the example !) e.g. [body temp](https://simplifier.net/forschungsnetzcovid-19/bodytemperature)
-  5. compare the fields with the ones of the template, to do so open this [link](n http://88.198.146.13/ckm/projects/1246.152.26/resourcecentre), search your template and click "View template"
+  5. compare the fields with the ones of the template, to do so open this [link](http://88.198.146.13/ckm/projects/1246.152.26/resourcecentre), search your template and click "View template"
   6. add this value mappings to the grapic (see examples, also in the left top corner is a legend)
  
 ### 5. Programming your mappings
