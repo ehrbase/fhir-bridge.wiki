@@ -61,7 +61,7 @@ To later test the implemented mapping, an example of the profile also needs to b
 To add a mapping to the fhir-bridge, the routing for the input has to be defined: when a resource is submitted how is it to be processed.
 The initial routing is already done, only some two classes need to be edited to do that. 
 
-#### Adding the fhir profile to the profile Enum
+#### 3a. Adding the fhir profile to the profile Enum
   1. open `fhir-bridge-poc/src/main/org/ehrbase/fhir-bridge/config/profile`
   2. add the line ```BODY_TEMP(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature"),``` to the `public enum profile`, above the last profile initialization e.g. :
 ```Java
@@ -78,7 +78,7 @@ Furthermore the url contained as the second parameter is found in your fhir JSON
     },
 ```
 
-#### Adding the profile to the routing of camle
+#### 3b. Adding the profile to the routing of camel
  1. open fhirbridge-poc/src/main/org/ehrbase/fhirbridge/ehr/converter/CompositionConverterResolver.java
  2. go to the method afterPropertiesSet()
  3. add 
@@ -94,12 +94,13 @@ to the method. Result should look like that :
         profiles.put(Profile.BLOOD_PRESSURE, new BloodPressureCompositionConverter());
         profiles.put(Profile.BODY_TEMP, new BodyTemperatureCompositionConverter());
 ```
- 4. create the class BodyTemperatureCompositionConverter in fhir-bridge-poc/src/main/java/org/ehrbase/fhirbridge/ehr/converter/
- 5. this class needs to implement the Resource class and the Composition class e.g.:
+#### 3c. Creating the CompositionConverter class where the mapping logic is done
+ 1. create the class BodyTemperatureCompositionConverter in fhir-bridge-poc/src/main/java/org/ehrbase/fhirbridge/ehr/converter/
+ 2. this class needs to implement the Resource class and the Composition class e.g.:
 ```Java
 public class BodyTemperatureCompositionConverter implements CompositionConverter<KoerpertemperaturComposition, Observation>
 ``` 
- 6. the CompositionConverter interface has two methods that needs to be set for each mappings that is done, the toComposition and fromComposition methods. The first one mapps fhir into the openEHR composition, the latter one the composition into fhir. In our example the method toComposition would look something like that:
+ 3. the CompositionConverter interface has two methods that needs to be set for each mappings that is done, the toComposition and fromComposition methods. The first one mapps fhir into the openEHR composition, the latter one the composition into fhir. In our example the method toComposition would look something like that:
 ```Java
 @Override
     public KoerpertemperaturComposition toComposition(Observation observation) { 
