@@ -57,7 +57,7 @@ To later test the implemented mapping, an example of the profile also needs to b
     }
   },
 ```
-### 3. Adding the mapping to the routing
+### 3. Add the routing for the mapping
 To add a mapping to the fhir-bridge, the routing for the input has to be defined. Since the basic functionality is already provided only two classes need to edited.
 
 #### 3a. Adding the fhir profile to the profile Enum
