@@ -1,4 +1,5 @@
 ## Setup 
+After seting up and running the FHIR-Bridge a mapping can be added by following the steps explained beyond.
 
 ### 1. Create a new branch
 Each change to the FHIR bridge should have a ticket created, explaining the change. Create a new feature branch with
