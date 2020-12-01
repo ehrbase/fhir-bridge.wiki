@@ -31,7 +31,7 @@ ticket number like: `feature/123_mapping_body_temperature`, where `123` stands f
   4. Move the Downloaded XML into the directory `fhir-bridge-poc/src/main/resources/profiles`
 
 #### 2c. FHIR profile example
-To later test the implementing mapping, an example of the profile also needs to be provided
+To later test the implemented mapping, an example of the profile also needs to be provided
   1. Visit https://simplifier.net/ForschungsnetzCovid-19/~resources?fhirVersion=R4&sortBy=RankScore_desc
   2. search for Body Temperature (Example)
   3. click on the Example and Download it as JSON
