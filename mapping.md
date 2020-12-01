@@ -78,12 +78,11 @@ Furthermore the url contained as the second parameter is found in your fhir JSON
     },
 ```
 
+### 4. Design your mapping
 
+### 5. programming your mapping
 
-
-### 4. programming your mapping
-
-### 5. Testing your mappings
+### 6. Testing your mappings
 add example also as explained in
 related [#42](https://github.com/ehrbase/fhir-bridge-poc/issues/42)
 
