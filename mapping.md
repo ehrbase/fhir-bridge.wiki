@@ -24,13 +24,16 @@ ticket number like: `feature/123_mapping_body_temperature`, where `123` stands f
   3. add the file to the directory `fhir-bridge-poc/src/main/resources/opt`
   Optional: Check the OPT in Pablos Tool:  toolkit.cabolabs.com
 
-#### 2b. FHIR profile
+#### 2b. Generate the openEHR Composition classes 
+
+
+#### 2c. FHIR profile
   1. Visit https://simplifier.net/ForschungsnetzCovid-19/~resources?fhirVersion=R4&sortBy=RankScore_desc
   2. search for Body Temperature (Profile)
   3. click on the Profile and Download a Snapshot as XML
   4. Move the Downloaded XML into the directory `fhir-bridge-poc/src/main/resources/profiles`
 
-#### 2c. FHIR profile example
+#### 2d. FHIR profile example
 To later test the implemented mapping, an example of the profile also needs to be provided
   1. Visit https://simplifier.net/ForschungsnetzCovid-19/~resources?fhirVersion=R4&sortBy=RankScore_desc
   2. search for Body Temperature (Example)
@@ -44,7 +47,9 @@ To later test the implemented mapping, an example of the profile also needs to b
       "system": "urn:ietf:rfc:4122",
       "value": "{{patientId}}"
     }
-  },```
+  },
+```
+
 
 
 
