@@ -73,7 +73,7 @@ Furthermore the url contained as the second parameter is found in your fhir JSON
 ```Javascript
 "meta": {
         "profile":  [
-            "**https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature**"
+            "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature"
         ]
     },
 ```
