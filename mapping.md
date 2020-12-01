@@ -16,3 +16,9 @@ ticket number like: `feature/123_mapping_body_temperature`, where `123` stands f
     # For later pushes:
     git push
 ```
+
+### 2. Add the operational template and FHIR profile for the mapping
+* Operational template (OPT format)
+  * Target directory `fhir-bridge/src/main/resources/opt`
+  * Source http://88.198.146.13/ckm/projects/1246.152.26/resourcecentre (GECCO Core)
+  * Check the OPT in Pablos Tool:  toolkit.cabolabs.com
