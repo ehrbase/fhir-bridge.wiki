@@ -99,7 +99,7 @@ to the method. Result should look like that :
         profiles.put(Profile.BLOOD_PRESSURE, new BloodPressureCompositionConverter());
         profiles.put(Profile.BODY_TEMP, new BodyTemperatureCompositionConverter());
 ```
-Hereby camel can route the input of an BodyTemp to the BodyTemperatureCompositionConverter where the mapping logic is contained. 
+Hereby camel can route the input of an BodyTemp to the BodyTemperatureCompositionConverter where the mapping logic is to be contained. 
  
 #### 3c. Creating the CompositionConverter class containing the mapping logic
  1. create the class BodyTemperatureCompositionConverter in ```fhir-bridge-poc/src/main/java/org/ehrbase/fhirbridge/ehr/converter/```
