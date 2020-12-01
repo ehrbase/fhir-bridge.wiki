@@ -101,7 +101,7 @@ to the method. Result should look like that :
 ```
 Hereby camel can route the input of an BodyTemp to the BodyTemperatureCompositionConverter where the mapping logic is contained. 
  
-#### 3c. Creating the CompositionConverter class where the mapping logic is done
+#### 3c. Creating the CompositionConverter class containing the mapping logic
  1. create the class BodyTemperatureCompositionConverter in ```fhir-bridge-poc/src/main/java/org/ehrbase/fhirbridge/ehr/converter/```
  2. this class needs to implement the CompositionConverter interface using the KoerpertermperaturComposition and Observation (remember body temp is an Observation). 
 Example:
