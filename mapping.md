@@ -10,9 +10,9 @@ ticket number like: `feature/123_mapping_body_temperature`, where `123` stands f
     git clone git@github.com:ehrbase/fhir-bridge-poc.git
     # default:
     cd fhir-bridge-poc
-    git checkout -b [BRANCH-NAME]
+    git checkout -b feature/123_mapping_body_temperature
     # At the first push:
-    git push -u origin [BRANCH-NAME]
+    git push -u origin feature/123_mapping_body_temperature
     # For later pushes:
     git push
 ```
