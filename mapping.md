@@ -140,4 +140,8 @@ In the next step the mapping needs to be implemented in your new CompositionConv
 add example also as explained in
 related [#42](https://github.com/ehrbase/fhir-bridge-poc/issues/42)
 
+### 7. Wait for the CI 
 
+### 8. Refactor your Code
+
+### 9. Submit Pull Request
