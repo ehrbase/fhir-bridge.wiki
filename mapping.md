@@ -18,8 +18,16 @@ ticket number like: `feature/123_mapping_body_temperature`, where `123` stands f
 ```
 
 ### 2. Add the operational template and FHIR profile for the mapping
-2a Operational template (OPT format)
+2a. Operational template (OPT format)
   1. visit http://88.198.146.13/ckm/projects/1246.152.26/resourcecentre
   2. download the Körpertemperatur.opt by clicking on it
   3. add the file to the directory `fhir-bridge-poc/src/main/resources/opt`
   Optional: Check the OPT in Pablos Tool:  toolkit.cabolabs.com
+
+2b. FHIR profile
+  1. Visit https://simplifier.net/ForschungsnetzCovid-19/~resources?fhirVersion=R4&sortBy=RankScore_desc
+  2. search for Body Temperature (Profile)
+  3. click on the Profile and Download a Snapshot as XML
+  4. 
+
+
