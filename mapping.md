@@ -28,6 +28,6 @@ ticket number like: `feature/123_mapping_body_temperature`, where `123` stands f
   1. Visit https://simplifier.net/ForschungsnetzCovid-19/~resources?fhirVersion=R4&sortBy=RankScore_desc
   2. search for Body Temperature (Profile)
   3. click on the Profile and Download a Snapshot as XML
-  4. 
+  4. Move the Downloaded XML into the directory `fhir-bridge-poc/src/main/resources/profiles`
 
 
