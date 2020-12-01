@@ -68,7 +68,7 @@ The initial routing is already done, only some two classes need to be edited to 
     BODY_TEMP(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature"),
     BODY_WEIGHT(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-weight");
 ```
-The values entered here depends on the values of the Profile you want to map, in case of the example the body temperature is a Observation.class, this may vary depending on the resourceType of your fhir resource!
+The values entered here depends on the values of the Profile you want to map, in case of our example, body temperature is a Observation. This may vary depending on the resourceType of your fhir resource!
 Furthermore the url contained as the second parameter is found in your fhir JSON example within the JSON object meta e.g.:
 ```Javascript
 "meta": {
