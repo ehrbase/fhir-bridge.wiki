@@ -25,6 +25,13 @@ ticket number like: `feature/123_mapping_body_temperature`, where `123` stands f
   Optional: Check the OPT in Pablos Tool:  toolkit.cabolabs.com
 
 #### 2b. Generate the openEHR Composition classes 
+  1. leave the fhir-bridge-poc folder 
+  2. clone the following project with `git clone https://github.com/ehrbase/openEHR_SDK`
+  3. enter the directory and execute `mvn clean install`
+  4. execute `java -jar YOUR_OPENEHR-SDK_PATH/generator/target/generator-0.3.7.jar -opt YOUR_FHIR-BRIDGE-POC_PATH/src/main/resources/opt/Körpertemperatur.opt -out YOUR_FHIR-BRIDGE-POC_PATH/src/main/java/ -package org.ehrbase.fhirbridge.ehr.opt`
+This serializes the classes to create the Body temp Composition with openEHR. 
+
+
 
 
 #### 2c. FHIR profile
