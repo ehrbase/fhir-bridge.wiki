@@ -94,8 +94,9 @@ to the method. Result should look like that :
         profiles.put(Profile.BODY_TEMP, new BodyTemperatureCompositionConverter());
 ```
 #### 3c. Creating the CompositionConverter class where the mapping logic is done
- 1. create the class BodyTemperatureCompositionConverter in fhir-bridge-poc/src/main/java/org/ehrbase/fhirbridge/ehr/converter/
- 2. this class needs to implement the Resource class and the Composition class e.g.:
+ 1. create the class BodyTemperatureCompositionConverter in ```fhir-bridge-poc/src/main/java/org/ehrbase/fhirbridge/ehr/converter/```
+ 2. this class needs to implement the CompositionConverter interface using the KoerpertermperaturComposition and Observation (remember body temp is an Observation). 
+Example:
 ```Java
 public class BodyTemperatureCompositionConverter implements CompositionConverter<KoerpertemperaturComposition, Observation>
 ``` 
