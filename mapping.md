@@ -49,7 +49,8 @@ To later test the implemented mapping, an example of the profile also needs to b
   5. Move it to fhir-bridge-poc/src/test/resources/**Observation**
   6. rename it to `create-body-temp.json`
   7. open the file and replace the object `subject` with the following lines:
-```"subject": {
+```
+"subject": {
     "identifier": {
       "system": "urn:ietf:rfc:4122",
       "value": "{{patientId}}"
