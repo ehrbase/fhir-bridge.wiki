@@ -30,4 +30,16 @@ ticket number like: `feature/123_mapping_body_temperature`, where `123` stands f
   3. click on the Profile and Download a Snapshot as XML
   4. Move the Downloaded XML into the directory `fhir-bridge-poc/src/main/resources/profiles`
 
+#### 2c. FHIR profile example
+To later test the implementing mapping, an example of the profile also needs to be provided
+  1. Visit https://simplifier.net/ForschungsnetzCovid-19/~resources?fhirVersion=R4&sortBy=RankScore_desc
+  2. search for Body Temperature (Example)
+  3. click on the Example and Download it as JSON
+  4. Open the JSON and search for the value of the field `¨resourceType¨`, in this case it is a **Observation**
+  5. Move it to fhir-bridge-poc/src/test/resources/**Observation**
+  6. rename it to `create-body-temp.json`
+
+
+  
+
 
