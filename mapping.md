@@ -78,6 +78,22 @@ Furthermore the url contained as the second parameter is found in your fhir JSON
     },
 ```
 
+#### Adding the profile to the routing of camle
+ 1. open fhirbridge-poc/src/main/org/ehrbase/fhirbridge/ehr/converter/CompositionConverterResolver.java
+ 2. go to the method afterPropertiesSet()
+ 3. add ```
+Java profiles.put(Profile.BODY_TEMP, new BodyTemperatureCompositionConverter());
+``` to the method. Result should look like that :
+```Java
+   @Override
+    public void afterPropertiesSet() {
+        profiles.put(Profile.DIAGNOSTIC_REPORT_LAB, new DiagnosticReportLabCompositionConverter());
+        profiles.put(Profile.BODY_HEIGHT, new BodyHeightCompositionConverter());
+        profiles.put(Profile.BLOOD_PRESSURE, new BloodPressureCompositionConverter());
+        profiles.put(Profile.BODY_TEMP, new BodyTemperatureCompositionConverter());
+...
+```
+
 
 
 ### 4. Designing the mapping
