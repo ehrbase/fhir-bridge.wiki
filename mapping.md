@@ -65,9 +65,19 @@ The initial routing is already done, only some two classes need to be edited to 
   1. open `fhir-bridge-poc/src/main/org/ehrbase/fhir-bridge/config/profile`
   2. add the line ```BODY_TEMP(Observation.class, "http://hl7.org/fhir/StructureDefinition/bodytemp"),``` to the `public enum profile`, above the last profile initialization e.g. :
 ```Java
-    BODY_TEMP(Observation.class, "http://hl7.org/fhir/StructureDefinition/bodytemp"), #this is what you have to enter
+    BODY_TEMP(Observation.class, "http://hl7.org/fhir/StructureDefinition/bodytemp"),
     BODY_WEIGHT(Observation.class, "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-weight");
 ```
+The values entered here depends on the values of the Profile you want to map, in case of the example the body temperature is a Observation.class, this may vary depending on the resourceType of your fhir resource!
+Furthermore the url contained as the second parameter is found in your fhir JSON within the JSON object meta e.g.:
+```Javascript
+"meta": {
+        "profile":  [
+            "https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/body-temperature"
+        ]
+    },
+```
+
 
 
 
