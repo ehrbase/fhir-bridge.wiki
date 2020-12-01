@@ -81,13 +81,13 @@ Furthermore the url contained as the second parameter is found in your fhir JSON
 
 
 ### 4. Designing the mapping
-  1. Go to Simplifier and open the resource you want to map again (not the example !) e.g. [body temp](https://simplifier.net/forschungsnetzcovid-19/bodytemperature)
-  2. now check which fields have to be contained (cardinality of 1 to 1) 
-  3. compare these fields to the ones of the temnplate  
-  4. open draw.io
-  5. open the file 
-  6. design your mappings 
-
+  1. download the following [graphic](https://drive.google.com/file/d/1naGVhto6efWfF2sDoO86pYTnaUiiMq3J/view)
+  2.  open [draw.io](www.draw.io)
+  3. import the graphic  (file -> open from -> device)
+  4. Go to Simplifier and open the resource you want to map again (not the example !) e.g. [body temp](https://simplifier.net/forschungsnetzcovid-19/bodytemperature)
+  5. compare the fields with the ones of the template, to do so open this [link](n http://88.198.146.13/ckm/projects/1246.152.26/resourcecentre), search your template and click "View template"
+  6. add this value mappings to the grapic (see examples, also in the left top corner is a legend)
+ 
 ### 5. Programming your mappings
 
 ### 6. Test your mappings
