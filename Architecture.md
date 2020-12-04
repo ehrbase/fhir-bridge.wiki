@@ -1,0 +1,1 @@
+![Example flow of an POST BodyTemp ](https://drive.google.com/file/d/1bjKtT3_wwN83OvwZJX8RZRs40sTFhkLi/view?usp=sharing)
