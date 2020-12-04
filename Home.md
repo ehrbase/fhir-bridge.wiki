@@ -6,6 +6,6 @@ Here are some instructions for the FHIR-OpenEHR-Mapping. But there can be much m
 
 ## Instructions for FHIR-OpenEHR-Mapping
 
-[Architecture and data flow](Architecture and data flow)
+[Architecture and data flow](Architecture)
 
 [Adding a new mapping to the bridge](mapping)
