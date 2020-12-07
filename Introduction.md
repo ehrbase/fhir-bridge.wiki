@@ -67,7 +67,7 @@ Checks if the fhir resource contains a patientID, if yes it is extracted and che
 ```Java
     .setHeader(CompositionConstants.COMPOSITION_CONVERTER, method(compositionConverterResolver, "resolve(${header.CamelFhirBridgeProfile})"))
 ```
-Sets the header with the name ```CompositionConstants.COMPOSITION_CONVERTER```, calls the resolve method of bean ```compositionConverterResolver```. As parameters of this method the Profile enum which was saved as part of the header CamelFhirBridgeProfile in the request validator is used. This part of the routing sets the mapping class that is to be used to map the Fhir resource to the openEHR composition.
+Sets the header with the name ```CompositionConstants.COMPOSITION_CONVERTER```, calls the resolve method of the bean ```compositionConverterResolver```. As parameters of this method the Profile enum which was saved as part of the header CamelFhirBridgeProfile in the request validator is used. This part of the routing sets the mapping class that is to be used to map the Fhir resource to the openEHR composition.
 
 #### 9. Execute mapping and send result to ehrbase
 ```Java
