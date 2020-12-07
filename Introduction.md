@@ -57,24 +57,24 @@ Sets the header of the exchange with the Name of the constant```FhirBridgeConsta
 ```
 Sets the body of the request with the value of body resource (Obsevation fhir json). The body is a DaoMethodOutcome of Fhir, to access the resource .resource has to be called. 
 
-7. Check Patient ids
+#### 7. Check Patient ids
 ```Java
       .process(patientIdProcessor) // check if patient id exists
 ```
 Checks if the fhir resource contains a patientID, if yes it is extracted and checked if it also exists in ehrbase. If not an error is thrown.
 
-8. Set header Composition converter
+#### 8. Set header Composition converter
 ```Java
     .setHeader(CompositionConstants.COMPOSITION_CONVERTER, method(compositionConverterResolver, "resolve(${header.CamelFhirBridgeProfile})"))
 ```
 Sets the header with the name ```CompositionConstants.COMPOSITION_CONVERTER```, calls the resolve method of bean ```compositionConverterResolver```. As parameters of this method the Profile enum which was saved as part of the header CamelFhirBridgeProfile in the request validator is used. This part of the routing sets the mapping class that is to be used to map the Fhir resource to the openEHR composition.
 
-9. Execute mapping and send result to ehrbase
+#### 9. Execute mapping and send result to ehrbase
 ```Java
    .to("ehr-composition:compositionProducer?operation=mergeCompositionEntity") 
 ```
 
-10. 
+#### 10. 
 ```Java
    .setBody(header(FhirBridgeConstants.METHOD_OUTCOME)); 
 ```
