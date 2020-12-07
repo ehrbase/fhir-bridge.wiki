@@ -17,7 +17,7 @@ Defines the audit logging for the endpoint.
 The provider provides the URL endpoint where the resource is submitted to by the user e.g. POST {server_url}/fhir/Observation.
 
 ### Routing
-
+To understand how routing works we will take a look at the following [method](https://github.com/ehrbase/fhir-bridge-poc/blob/841764f97c5409d102ca1e09edaf2f7b17404e3f/src/main/java/org/ehrbase/fhirbridge/camel/route/ObservationRoutes.java#L42) of the Observation Routing.
 
 ### Converter
 
