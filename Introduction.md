@@ -42,6 +42,14 @@ The process requestValidator, validates the profile if it is e.g. supported, if 
 ```Java
       .bean(observationDao, "create(${body})")
 ```
+Sends the message to a bean endpoint, where the method create of the observationDao is called. The create takes the body of the message as parameter, so in this case our FHIR json. The observation dao provides a data access object for this resource by doing so.
+
+#### 5. Set header for method outcome
+```Java
+      .setHeader(FhirBridgeConstants.METHOD_OUTCOME, body())
+```
+
+
 ### Converter
 
 
