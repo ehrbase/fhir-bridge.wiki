@@ -85,3 +85,4 @@ Sets the Body of the exchange with the value of the Header, in this case the unm
 Class that contains the mapping from a fhir resource to a openehr composition and vice versa. 
 
 ### Examples of data flow
+[Example flow of a POST BodyTemp](https://drive.google.com/file/d/14blDTU7aB0mMUKBHdYvAubnWT13rOyO_/view?usp=sharing)
