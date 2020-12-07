@@ -49,7 +49,7 @@ Sends the exchange to a bean endpoint, where the method create of the observatio
 ```Java
       .setHeader(FhirBridgeConstants.METHOD_OUTCOME, body())
 ```
-Sets the header of the exchange with the Name of the constant```FhirBridgeConstants.METHOD_OUTCOME``` and the value of the header with the body of the request (observation fhir resource). 
+Sets the header of the exchange with the Name of the constant```FhirBridgeConstants.METHOD_OUTCOME``` and the value of the header with the body of the exchange so the observation fhir resource that was submitted. 
 
 #### 6. Set Body 
 ```Java
