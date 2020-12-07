@@ -4,6 +4,6 @@ Here are some instructions for the FHIR-OpenEHR-Mapping. But there can be much m
 
 ## Instructions for FHIR-OpenEHR-Mapping
 
-[Data flow of mappings](Dataflow)
+[Introduction and data flow](Introduction and data flow)
 
 [Adding a new mapping to the bridge](mapping)
