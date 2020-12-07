@@ -30,7 +30,7 @@ This defines from what endpoint data should be routed, in our case the one we al
       .process(defaultExceptionHandler)
       .end()
  ```
-When an exception appears (onException) it is to be processed (defaultExceptionHandler) and the specific routing ended.
+When an exception appears (onException) it is to be processed (defaultExceptionHandler) and the routing ended.
 
 #### 3. Validate Resource
 ```Java
@@ -39,7 +39,9 @@ When an exception appears (onException) it is to be processed (defaultExceptionH
 The process requestValidator, validates the profile if it is e.g. supported, if not returns specific error message.
 
 #### 4. Providing a data access object 
-
+```Java
+      .bean(observationDao, "create(${body})")
+```
 ### Converter
 
 
