@@ -79,11 +79,9 @@ Sends the echange to the composition endpoiint. Here the mergeComposition Entity
 ```Java
    .setBody(header(FhirBridgeConstants.METHOD_OUTCOME)); 
 ```
-Sets the Body of the exchange with the value of the Header, in this case the unmodified fhir observation json that was initally submitted to the server. This is returned by the server to the user.
+Sets the Body of the exchange with the value of the Header, in this case the unmodified fhir observation json that was initally submitted to the server. This json is returned to the user, if the mapping was successful.
 
 ### Converter
-
-
-
+Class that contains the mapping from a fhir resource to a openehr composition and vice versa. 
 
 ### Examples of data flow
