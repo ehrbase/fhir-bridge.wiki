@@ -8,13 +8,13 @@ Apache camel supports different types of [endpoints](https://camel.apache.org/ma
 A camel component is a factory for the endpoints of the Fhir bridge. In our case we use the fhir custom component provided by ipf for Fhir endpoints. A component is auto discovered by camel and instantiates a Fhir Transaction e.g. [CreateObservationComponent](https://github.com/ehrbase/fhir-bridge-poc/blob/develop/src/main/java/org/ehrbase/fhirbridge/camel/component/fhir/observation/CreateObservationComponent.
 
 ### Transaction
-A Transaction initializes the endpoint by setting its [parameters](https://oehf.github.io/ipf-docs/docs/ihe/fhirAdvanced/) e.g. [CreateObservationTransaction](https://github.com/ehrbase/fhir-bridge-poc/blob/develop/src/main/java/org/ehrbase/fhirbridge/fhir/observation/CreateObservationTransaction.java). This includes e.g. the FHIR version, Audit Strategy, Provider etc. .
+A Transaction initializes the endpoint by setting its [parameters](https://oehf.github.io/ipf-docs/docs/ihe/fhirAdvanced/) e.g. [CreateObservationTransaction](https://github.com/ehrbase/fhir-bridge-poc/blob/develop/src/main/java/org/ehrbase/fhirbridge/fhir/observation/CreateObservationTransaction.java). Such parameters are as an example the FHIR version, the Audit Strategy and the Provider etc. .
 
 ### Audit Strategy
 Defines the audit logging for the endpoint. 
 
 ### Provider 
-The provider provides the URL endpoint where the resource is submitted to by the user e.g.  POST {server_url}/fhir/Observation.
+The provider provides the URL endpoint where the resource is submitted to by the user e.g. POST {server_url}/fhir/Observation.
 
 ### Routing
 
