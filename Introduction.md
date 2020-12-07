@@ -43,7 +43,7 @@ Also sets the header ```FhirBridgeConstants.PROFILE``` of the exchange with the 
 ```Java
       .bean(observationDao, "create(${body})")
 ```
-Sends the exchange to a bean endpoint, where the method create of the observationDao is called. The create takes the body of the exchange as parameter, so in this case our FHIR json. The observation dao provides a data access object for this resource by doing so.
+Sends the exchange to a bean endpoint, where the method create of the observationDao is called. The create takes the body of the exchange as parameter, so in this case our FHIR json. 
 
 #### 5. Set header for method outcome
 ```Java
