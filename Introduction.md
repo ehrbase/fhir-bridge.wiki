@@ -48,7 +48,13 @@ Sends the message to a bean endpoint, where the method create of the observation
 ```Java
       .setHeader(FhirBridgeConstants.METHOD_OUTCOME, body())
 ```
+Sets the header of the exchange with the Name of the constant```FhirBridgeConstants.METHOD_OUTCOME``` and the value of the header with the body of the request (observation fhir resource). 
 
+#### 6. Set Body 
+```Java
+      .setBody(simple("${body.resource}")) 
+```
+Sets the body of the request with the value of body resource (Obsevation fhir json). The body is a DaoMethodOutcome of Fhir, to access the resource .resource has to be called. 
 
 ### Converter
 
