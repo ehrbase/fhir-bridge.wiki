@@ -61,7 +61,7 @@ Sets the body of the exchange with the value of body resource (Obsevation fhir j
 ```Java
       .process(patientIdProcessor) // check if patient id exists
 ```
-Checks if the fhir resource contains a patientID, if yes it is extracted and checked if it also exists in ehrbase. If not an error is thrown.
+Processes the fhir resource, checks if it contains a patientID, if yes it is extracted and verified that it also exists in ehrbase. If not an error is thrown.
 
 #### 8. Set header Composition converter
 ```Java
