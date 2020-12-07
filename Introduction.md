@@ -26,7 +26,6 @@ This defines from what endpoint data should be routed, in our case the one we al
 
 #### 2. Exception 
 ```Java 
-from("fhir-create-observation:fhirConsumer?fhirContext=#fhirContext")
       .onException(Exception.class)
       .process(defaultExceptionHandler)
       .end()
@@ -35,10 +34,6 @@ When an exception appears (onException) it is to be processed (defaultExceptionH
 
 #### 3. Validate Resource
 ```Java
-from("fhir-create-observation:fhirConsumer?fhirContext=#fhirContext")
-      .onException(Exception.class)
-      .process(defaultExceptionHandler)
-      .end()
       .process(requestValidator)
 ```
 The process requestValidator, validates the profile if it is e.g. supported, if not returns specific error message.
