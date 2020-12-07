@@ -8,7 +8,7 @@ Apache camel supports different types of [endpoints](https://camel.apache.org/ma
 A camel component is a factory for the endpoints of the Fhir bridge. In our case we use the fhir custom component provided by ipf for Fhir endpoints. A component is auto discovered by camel and instantiates a Fhir Transaction e.g. [CreateObservationComponent](https://github.com/ehrbase/fhir-bridge-poc/blob/develop/src/main/java/org/ehrbase/fhirbridge/camel/component/fhir/observation/CreateObservationComponent.java).
 
 ### Transaction
-The Transaction sets the [parameters](https://oehf.github.io/ipf-docs/docs/ihe/fhirAdvanced/) for the Fhir endpoint.
+A Transaction initializes the endpoint by setting its [parameters](https://oehf.github.io/ipf-docs/docs/ihe/fhirAdvanced/) e.g. [CreateObservationTransaction](https://github.com/ehrbase/fhir-bridge-poc/blob/develop/src/main/java/org/ehrbase/fhirbridge/fhir/observation/CreateObservationTransaction.java).
 
 ### Audit Strategy
 
