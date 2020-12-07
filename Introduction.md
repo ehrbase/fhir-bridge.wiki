@@ -18,6 +18,12 @@ The provider provides the URL endpoint where the resource is submitted to by the
 
 ### Routing
 To understand how routing works we will take a look at the following [method](https://github.com/ehrbase/fhir-bridge-poc/blob/841764f97c5409d102ca1e09edaf2f7b17404e3f/src/main/java/org/ehrbase/fhirbridge/camel/route/ObservationRoutes.java#L42) of the Observation Routing.
+1. ```from("fhir-create-observation:fhirConsumer?fhirContext=#fhirContext")```
+This defines from what endpoint data should be routed, in our case the one we already shown above [CreateObservationTransaction](https://github.com/ehrbase/fhir-bridge-poc/blob/develop/src/main/java/org/ehrbase/fhirbridge/fhir/observation/CreateObservationTransaction.java) (has the name fhir-create-observation). The ```fhirContext=#fhirContext``` defines the fhirContext, in our case a global HAPI Fhir context of the fhir-bridge (defined by IPF). 
+
+2. ```.onException(Exception.class)
+      .process(defaultExceptionHandler)
+      .end() ```
 
 ### Converter
 
