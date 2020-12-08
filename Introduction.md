@@ -40,7 +40,7 @@ When an exception appears (onException) it is to be processed (defaultExceptionH
       .process(requestValidator)
 ```
 The process requestValidator, validates the profile if it is e.g. supported, if not an error message is returned.
-The method also sets the header ```FhirBridgeConstants.PROFILE``` of the exchange, with the profile enum (e.g. Profile.BODY_HEIGHT).
+The method also sets the header ```FhirBridgeConstants.PROFILE``` of the message, with the profile enum (e.g. Profile.BODY_HEIGHT).
 
 #### 4. Providing a data access object 
 ```Java
