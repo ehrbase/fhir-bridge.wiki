@@ -136,7 +136,7 @@ and fromComposition:
 ### 5. Programming your mappings
 In the next step the mapping needs to be implemented in your new CompositionConverter, in our case BodyTemperatureCompositionConverter.
 
-Afterwards POST the example fhir json and return the Composition that was created from ehrbase. Check if the composition contains all the values as intended. 
+Afterwards POST the example fhir json to the fhir-bridge ({base_url/fhir/Observation}). Within the log of the fhir-bridge server, the composition version uid is returned. Copy this uid and send an request to ehrbase to return this composition. Check if the composition contains all the values as intended. 
 
 ### 6. Test your mappings
 add example also as explained in
