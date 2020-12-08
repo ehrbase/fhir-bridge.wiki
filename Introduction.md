@@ -75,7 +75,7 @@ Sets the header with the name ```CompositionConstants.COMPOSITION_CONVERTER```, 
 ```
 Sends the echange to the composition endpoiint. Here the mergeComposition Entity method is called. This method executes the CompositionConverter (mapping of the fhir resource to an ehrbase composition) and sends the result to ehrbase. 
 
-#### 10. 
+#### 10. Set return Body
 ```Java
    .setBody(header(FhirBridgeConstants.METHOD_OUTCOME)); 
 ```
