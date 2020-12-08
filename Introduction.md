@@ -25,7 +25,7 @@ Routes contain the flow of logic and interaction between the components and syst
 ```Java 
 from("fhir-create-observation:fhirConsumer?fhirContext=#fhirContext")
 ```
-This defines from what endpoint data should be routed, in our case the one we already shown above [CreateObservationTransaction](https://github.com/ehrbase/fhir-bridge-poc/blob/develop/src/main/java/org/ehrbase/fhirbridge/fhir/observation/CreateObservationTransaction.java) (has the name fhir-create-observation). The ```fhirContext=#fhirContext``` defines the fhirContext, in our case the global HAPI Fhir context of the fhir-bridge (defined by IPF). 
+This defines from what endpoint data is to be processed, in our case the one we already shown above [CreateObservationTransaction](https://github.com/ehrbase/fhir-bridge-poc/blob/develop/src/main/java/org/ehrbase/fhirbridge/fhir/observation/CreateObservationTransaction.java) (has the name fhir-create-observation). The ```fhirContext=#fhirContext``` defines the fhirContext, in our case the global HAPI Fhir context of the fhir-bridge (defined by IPF). 
 
 #### 2. Exception 
 ```Java 
