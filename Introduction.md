@@ -22,7 +22,7 @@ To understand how routing works we will take a look at the following [method](ht
 ```Java 
 from("fhir-create-observation:fhirConsumer?fhirContext=#fhirContext")
 ```
-This defines from what endpoint data should be routed, in our case the one we already shown above [CreateObservationTransaction](https://github.com/ehrbase/fhir-bridge-poc/blob/develop/src/main/java/org/ehrbase/fhirbridge/fhir/observation/CreateObservationTransaction.java) (has the name fhir-create-observation). The ```fhirContext=#fhirContext``` defines the fhirContext, in our case a global HAPI Fhir context of the fhir-bridge (defined by IPF). 
+This defines from what endpoint data should be routed, in our case the one we already shown above [CreateObservationTransaction](https://github.com/ehrbase/fhir-bridge-poc/blob/develop/src/main/java/org/ehrbase/fhirbridge/fhir/observation/CreateObservationTransaction.java) (has the name fhir-create-observation). The ```fhirContext=#fhirContext``` defines the fhirContext, in our case the global HAPI Fhir context of the fhir-bridge (defined by IPF). 
 
 #### 2. Exception 
 ```Java 
@@ -36,26 +36,26 @@ When an exception appears (onException) it is to be processed (defaultExceptionH
 ```Java
       .process(requestValidator)
 ```
-The process requestValidator, validates the profile if it is e.g. supported, if not returns specific error message.
-Also sets the header ```FhirBridgeConstants.PROFILE``` of the exchange with the profile enum (e.g. Profile.BODY_HEIGHT).
+The process requestValidator, validates the profile if it is e.g. supported, if not an error message is returned.
+The method also sets the header ```FhirBridgeConstants.PROFILE``` of the exchange, with the profile enum (e.g. Profile.BODY_HEIGHT).
 
 #### 4. Providing a data access object 
 ```Java
       .bean(observationDao, "create(${body})")
 ```
-Sends the exchange to a bean endpoint, where the method create of the observationDao is called. The create takes the body of the exchange as parameter, so in this case our FHIR json. 
+Sends the exchange to a bean endpoint, where the method create of the observationDao is called. The create takes the body of the exchange as parameter, so in this case our Fhir json. This provides an easier access of the resource json using a DAO.
 
 #### 5. Set header for method outcome
 ```Java
       .setHeader(FhirBridgeConstants.METHOD_OUTCOME, body())
 ```
-Sets the header of the exchange with the Name of the constant```FhirBridgeConstants.METHOD_OUTCOME``` and the value of the header with the body of the exchange so the observation fhir resource that was submitted. 
+Sets the header of the exchange with the constant```FhirBridgeConstants.METHOD_OUTCOME``` and the value of the header with the current body of the exchange, so the Fhir json.
 
 #### 6. Set Body 
 ```Java
       .setBody(simple("${body.resource}")) 
 ```
-Sets the body of the exchange with the value of body resource (Obsevation fhir json). The body is a DaoMethodOutcome of Fhir, to access the resource .resource has to be called. 
+Sets the body of the exchange with the fhir json (access via the former bean DAO). The body is a DaoMethodOutcome of Fhir, to access the resource directly. ```.resource``` is called.
 
 #### 7. Check Patient ids
 ```Java
