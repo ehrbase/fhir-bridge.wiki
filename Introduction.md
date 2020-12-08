@@ -17,7 +17,7 @@ Defines the audit logging for the endpoint.
 The provider provides the URL endpoint where the resource is submitted to by the user e.g. POST {server_url}/fhir/Observation.
 
 ### Exchange and Message
-The Message contains the data that is transfered to a route, it has a header and a body. The exchange is the container of the message, allows different types of messages e.g. one-way, request-response etc.
+The Message contains the data that is transferred to a route, it has a header and a body. The exchange is the container of the message, it supports different types of messages e.g. one-way, request-response etc.
 
 ### Routes
 Routes contain the flow of logic and interaction between the components and systems. To understand how routing works we will take a look at the following [method](https://github.com/ehrbase/fhir-bridge-poc/blob/841764f97c5409d102ca1e09edaf2f7b17404e3f/src/main/java/org/ehrbase/fhirbridge/camel/route/ObservationRoutes.java#L42) of the Observation Routing.
@@ -46,43 +46,44 @@ The method also sets the header ```FhirBridgeConstants.PROFILE``` of the exchang
 ```Java
       .bean(observationDao, "create(${body})")
 ```
-Sends the exchange to a bean endpoint, where the method create of the observationDao is called. The create takes the body of the exchange as parameter, so in this case our Fhir json. This provides an easier access of the resource json using a DAO.
+Sends a message to a bean endpoint, where the method create of the observationDao is called. The create takes the body of the message as parameter, so in this case our Fhir json. This provides an easier access for the resource json.
 
 #### 5. Set header for method outcome
 ```Java
       .setHeader(FhirBridgeConstants.METHOD_OUTCOME, body())
 ```
-Sets the header of the exchange with the constant```FhirBridgeConstants.METHOD_OUTCOME``` and the value of the header with the current body of the exchange, so the Fhir json.
+Sets the header name of the message with the constant```FhirBridgeConstants.METHOD_OUTCOME``` and the value of the header with the current body of the message, so the Fhir json.
 
 #### 6. Set Body 
 ```Java
       .setBody(simple("${body.resource}")) 
 ```
-Sets the body of the exchange with the fhir json (access via the former bean DAO). The body is a DaoMethodOutcome of Fhir, to access the resource directly. ```.resource``` is called.
+Sets the body of the message with the Fhir json (access via the former bean DAO). The body is a DaoMethodOutcome of Fhir, to access the resource directly. ```.resource``` is called.
 
 #### 7. Check Patient ids
 ```Java
       .process(patientIdProcessor) // check if patient id exists
 ```
-In this process the PatientID is verified. It is checked if it exist in the fhir json and that it is also contained in the ehrbase instance. If not a error message is returned. 
+In this process the PatientID is verified. This includes checking if the patient id exists within the FHIR json and that this id is also contained in the ehrbase instance. If not a error message is returned. 
 
 #### 8. Set header Composition converter
 ```Java
     .setHeader(CompositionConstants.COMPOSITION_CONVERTER, method(compositionConverterResolver, "resolve(${header.CamelFhirBridgeProfile})"))
 ```
-Sets the header with the name ```CompositionConstants.COMPOSITION_CONVERTER```, calls the resolve method of the bean ```compositionConverterResolver```. As parameters of this method the Profile enum which was saved as part of the header CamelFhirBridgeProfile in the request validator is used. This part of the routing sets the mapping class that is to be used to map the Fhir resource to the openEHR composition.
+Sets the header with the name ```CompositionConstants.COMPOSITION_CONVERTER```, calls the resolve method of the bean ```compositionConverterResolver```. As parameters of this method the Profile enum is used (was set within the requestValidator). For each Profile there is a specific mapping, using the Profile enum this mapping is identified.
 
 #### 9. Execute mapping and send result to ehrbase
 ```Java
    .to("ehr-composition:compositionProducer?operation=mergeCompositionEntity") 
 ```
-Sends the echange to the composition endpoiint. Here the mergeComposition Entity method is called. This method executes the CompositionConverter (mapping of the fhir resource to an ehrbase composition) and sends the result to ehrbase. 
+Sends the exchange to the composition endpoint. Here the mergeComposition Entity method is called. This method executes the CompositionConverter (mapping of the fhir resource to an ehrbase composition) and sends the result to ehrbase. 
 
 #### 10. Set return Body
 ```Java
    .setBody(header(FhirBridgeConstants.METHOD_OUTCOME)); 
 ```
-Sets the Body of the exchange with the value of the Header, in this case the unmodified fhir observation json that was initally submitted to the server. This json is returned to the user, if the mapping was successful.
+
+At last the body of the message is set with the initially submitted Fhir resource, which was saved under the header in step 5. This json is returned to the user, if the mapping was successful.
 
 ### Converter
 Class that contains the mapping from a fhir resource to a openehr composition and vice versa. 
