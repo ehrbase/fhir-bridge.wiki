@@ -20,9 +20,9 @@ ticket number like: `feature/123_mapping_body_temperature`, where `123` stands f
 ### 2. Add the operational template and FHIR profile for the mapping
 #### 2a. Operational template (OPT format)
   1. visit http://88.198.146.13/ckm/projects/1246.152.26/resourcecentre
-  2. download the Körpertemperatur.opt by clicking on it
+  2. download the `Körpertemperatur.opt` by clicking on it
   3. add the file to the directory `fhir-bridge-poc/src/main/resources/opt`
-  Optional: Check the OPT in Pablos Tool:  toolkit.cabolabs.com
+  - Optional: Check the OPT in Pablos Tool:  toolkit.cabolabs.com
 
 #### 2b. Generate the openEHR Composition classes 
   1. leave the fhir-bridge-poc folder 
