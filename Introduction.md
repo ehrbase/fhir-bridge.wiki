@@ -2,6 +2,7 @@
 The basic components of the fhir-bridge are explained in this chapter. As an example the mapping of an observation is used. If a path is referenced it always uses `fhir-bridge-poc/src/main/java/org/ehrbase/fhirbridge` as origin.
 
 ### Endpoint
+
 Apache camel supports different types of [endpoints](https://camel.apache.org/manual/latest/book-getting-started.html#BookGettingStarted-Endpoint). Another specific endpoint that is important here are the Fhir endpoints. They provide specific endpoints for Fhir resource that are to be processed, in our case e.g. mapped to openEHR. 
 
 ### Component 
@@ -16,8 +17,8 @@ Defines the audit logging for the endpoint.
 ### Provider 
 The provider provides the URL endpoint where the resource is submitted to by the user e.g. POST {server_url}/fhir/Observation.
 
-### Routing
-To understand how routing works we will take a look at the following [method](https://github.com/ehrbase/fhir-bridge-poc/blob/841764f97c5409d102ca1e09edaf2f7b17404e3f/src/main/java/org/ehrbase/fhirbridge/camel/route/ObservationRoutes.java#L42) of the Observation Routing.
+### Routes
+Routes contain the flow of logic and interaction between the components and systems. To understand how routing works we will take a look at the following [method](https://github.com/ehrbase/fhir-bridge-poc/blob/841764f97c5409d102ca1e09edaf2f7b17404e3f/src/main/java/org/ehrbase/fhirbridge/camel/route/ObservationRoutes.java#L42) of the Observation Routing.
 #### 1. From 
 ```Java 
 from("fhir-create-observation:fhirConsumer?fhirContext=#fhirContext")
