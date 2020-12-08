@@ -86,7 +86,7 @@ Sends an exchange to the composition endpoint. Here the mergeComposition Entity 
 At last the body of the message is set with the initially submitted Fhir resource, which was saved under the header in step 5. This json is returned to the user, if the mapping was successful.
 
 ### Converter
-Class that contains the mapping from a fhir resource to a openehr composition and vice versa. 
+Class that contains the mapping from a fhir resource to an openehr composition and vice versa. 
 
 ### Examples of data flow
 [Example flow of a POST BodyTemp](https://drive.google.com/file/d/14blDTU7aB0mMUKBHdYvAubnWT13rOyO_/view?usp=sharing)
