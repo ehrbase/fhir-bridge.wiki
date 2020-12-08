@@ -136,7 +136,7 @@ and fromComposition:
 ### 5. Programming your mappings
 In the next step the mapping needs to be implemented in your new CompositionConverter, in our case BodyTemperatureCompositionConverter.
 
-POST mapping and check for output in ehrbase. 
+Afterwards POST the example fhir json and return the Composition that was created from ehrbase. Check if the composition contains all the values as intended. 
 
 ### 6. Test your mappings
 add example also as explained in
