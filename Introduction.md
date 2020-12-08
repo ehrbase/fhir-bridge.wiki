@@ -1,5 +1,5 @@
 ## Basic components
-The basic components of the fhir-bridge are explained in this chapter. As an example the mapping of an observation is used. If a path is referenced it always uses `fhir-bridge-poc/src/main/java/org/ehrbase/fhirbridge` as origin.
+The basic components of the fhir-bridge are explained in this chapter. As an example the mapping of an fhir observation is used.
 
 ### Endpoint
 Channel to which a system can receive or send a message. Apache camel supports different types of [endpoints](https://camel.apache.org/manual/latest/book-getting-started.html#BookGettingStarted-Endpoint). Another specific endpoint that is important here are the Fhir endpoints. They provide specific endpoints for Fhir resource that are to be processed, in our case e.g. mapped to openEHR. 
