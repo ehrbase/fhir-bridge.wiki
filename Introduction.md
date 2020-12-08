@@ -33,7 +33,7 @@ This defines from what endpoint data is to be processed, in our case the one we 
       .process(defaultExceptionHandler)
       .end()
  ```
-When an exception appears (onException) it is to be processed (defaultExceptionHandler) and the routing ended.
+When an exception appears (onException) it is to be processed (defaultExceptionHandler) and the route ended (no futher processing of the message).
 
 #### 3. Validate Resource
 ```Java
