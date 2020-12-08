@@ -61,7 +61,7 @@ Sets the body of the exchange with the fhir json (access via the former bean DAO
 ```Java
       .process(patientIdProcessor) // check if patient id exists
 ```
-Processes the fhir resource, checks if it contains a patientID, if yes it is extracted and verified that it also exists in ehrbase. If not an error is thrown.
+In this process the PatientID is verified. It is checked if it exist in the fhir json and that it is also contained in the ehrbase instance. If not a error message is returned. 
 
 #### 8. Set header Composition converter
 ```Java
