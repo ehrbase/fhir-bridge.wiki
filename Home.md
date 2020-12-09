@@ -4,7 +4,7 @@ Here are some instructions for the FHIR-OpenEHR-Mapping. But there can be much m
 
 ## Instructions for FHIR-OpenEHR-Mapping
 
-[1. Introduction](Introduction)
+[1. Introduction](1. Introduction)
 
 [2. Documentation of data flows](DataFlow)
 
