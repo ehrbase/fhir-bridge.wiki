@@ -30,8 +30,10 @@ Since the maven plugin enforces deployment of a pre-commit hook that will format
 [INFO] Total time:  1.703 s
 [INFO] Finished at: 2020-12-19T23:13:11+01:00
 [INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal com.cosium.code:git-code-format-maven-plugin:3.0:validate-code-format (default-cli) on project fhir-bridge:
-.../fhir-bridge/src/main/java/org/ehrbase/fhirbridge/ehr/converter/BodyHeightCompositionConverter.java is not correctly formatted ! -> [Help 1]
+[ERROR] Failed to execute goal com.cosium.code:git-code-format-maven-plugin:3.0:validate-code-format (default-cli)
+on project fhir-bridge:
+.../fhir-bridge/src/main/java/org/ehrbase/fhirbridge/ehr/converter/BodyHeightCompositionConverter.java
+is not correctly formatted ! -> [Help 1]
 [ERROR] 
 
 ```
