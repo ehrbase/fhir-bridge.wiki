@@ -1,7 +1,7 @@
 # Table Of Contents
 
 ## Coding Standard
-### [Google Java Style](https://github.com/ehrbase/fhir-bridge/wiki/CodingStandard)
+### [Google Java Style](https://github.com/ehrbase/fhir-bridge/wiki/Coding-Standard)
 
 
 ## FHIR-OpenEHR-Mapping
