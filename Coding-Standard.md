@@ -37,3 +37,12 @@ is not correctly formatted ! -> [Help 1]
 [ERROR] 
 
 ```
+
+
+### Other Frequently Asked Questions
+Head over to [plugin's README](https://github.com/Cosium/git-code-format-maven-plugin#frequently-asked-questions)
+
+
+
+### Help, I'm using Eclipse!
+Normally I'd say: selbst schuld! But I'll fast forward you to this [stackoverflow answer](https://stackoverflow.com/a/52623192/4445175)
