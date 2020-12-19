@@ -1,10 +1,10 @@
 # Table Of Contents
 
 ## Coding Standard
-### Google Java Style
+### [Google Java Style](https://github.com/ehrbase/fhir-bridge/wiki/CodingStandard)
 
 
 ## FHIR-OpenEHR-Mapping
-### 1. Introduction
-### 2. DataFlow
-### 3. Add New Mapping
+### [1. Introduction](https://github.com/ehrbase/fhir-bridge/wiki/1.-Introduction)
+### [2. DataFlow](https://github.com/ehrbase/fhir-bridge/wiki/2.-DataFlow)
+### [3. Add New Mapping](https://github.com/ehrbase/fhir-bridge/wiki/3.-Add-new-mapping)
