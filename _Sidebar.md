@@ -1,8 +1,10 @@
 # Table Of Contents
 
+## FHIR Bridge Configuration
+### [Terminology Validation](https://github.com/ehrbase/fhir-bridge/wiki/Terminology-Validation)
+
 ## Coding Standard
 ### [Google Java Style](https://github.com/ehrbase/fhir-bridge/wiki/Coding-Standard)
-
 
 ## FHIR-OpenEHR-Mapping
 ### [1. Introduction](https://github.com/ehrbase/fhir-bridge/wiki/1.-Introduction)
