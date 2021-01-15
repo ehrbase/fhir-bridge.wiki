@@ -2,7 +2,6 @@
 
 ## FHIR Bridge Configuration
 * [Terminology Validation](https://github.com/ehrbase/fhir-bridge/wiki/Terminology-Validation)
-* [Configuration Properties](https://github.com/ehrbase/fhir-bridge/wiki/Configuration-Properties)
 
 ## Coding Standard
 ### [Google Java Style](https://github.com/ehrbase/fhir-bridge/wiki/Coding-Standard)
