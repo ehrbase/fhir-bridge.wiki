@@ -7,7 +7,7 @@ However the application supports 3 different modes that might be activated using
 ## `TerminologyValidationMode.NONE` (default value)
 No terminology checks executed on the submitted FHIR resources.
 
-```yml
+```yaml
 fhir-bridge:
   fhir:
     validation:
@@ -20,7 +20,7 @@ This mode enables the [`InMemoryTerminologyServerValidationSupport`](https://hap
 
 > **INFO**: This mode allows to validate most of the terminologies defined as part of the [FHIR specification](https://www.hl7.org/fhir/terminologies.html). Other CodeSystems and ValueSets are ignored.
 
-```yml
+```yaml
 fhir-bridge:
   fhir:
     validation:
@@ -35,7 +35,7 @@ This last version of the FHIR-Bridge is now using the [`RemoteTerminologyService
 
 > **WARNING**: When this mode is enabled, the FHIR-Brdige validates all the terminology content using the remote server. Consequently, please make sure that the instance of the remote terminology server contains the mandatory CodeSystems and ValueSets.
 
-```yml
+```yaml
 fhir-bridge:
   fhir:
     validation:
@@ -48,7 +48,7 @@ fhir-bridge:
 ##  `TerminologyValidationMode.MIXED` 
 This mode combines the features of the `TerminologyValidationMode.INTERNAL` and the `TerminologyValidationMode.REMOTE`, as described above.
 
-```yml
+```yaml
 fhir-bridge:
   fhir:
     validation:
@@ -57,3 +57,25 @@ fhir-bridge:
         server-base-url: https://fhir-terminology-server.ehrbase.org/fhir
 ```
 > **WARNING**: Do not forget to configure the remote terminology server URL using the property: `fhir-bridge.fhir.validation.terminology.server-base-url`
+
+## Two-Way SSL authentication
+If the remote terminology server requires to establish a Two-Way SSL (Mutual Authentication) connection, the FHIR Bridge can setup the SSL context using few additional configuration properties:
+
+```yaml
+fhir-bridge:
+  fhir:
+    validation:
+      terminology:
+        mode: mixed
+        server-base-url: https://two-way-ssl.terminology-server.ehrbase.org/fhir
+  http-client:
+    ssl:
+      enabled: true
+      key-password:                        # Password used to access the key in the key store
+      key-store:                           # Path to the key store that holds the SSL certificate
+      key-store-password:                  # Password used to access the key store
+      key-store-type:                      # Type of the key store
+      trust-store:                         # Trust store that holds SSL certificates
+      trust-store-password:                # Password used to access the trust store
+      trust-store-type:                    # Type of the trust store
+```
