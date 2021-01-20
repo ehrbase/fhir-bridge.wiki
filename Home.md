@@ -14,6 +14,16 @@ Here are some instructions for the FHIR-OpenEHR-Mapping. But there can be much m
 
 Grafische Mapping Dokumentationen
 
+### Vereinbarungen aus Mapper-Meeting 2021-01-20
+- S aus fhir-profil muss dargestellt werden 
+- oben fhir unten ehr
+- farbige Kästen für verschiedene Typen
+- Mappings (default)
+  - codeableConcept -> dv_codedText
+  - Birger hat Liste
+
+### Fertige Dokus
+
 * [Blutdruck](Blood-Pressure-documentation)
 * [Patient in ICU](PatientInICU-Documentation)
 * [SOFA Score](SOFA-Score-Documentation)
