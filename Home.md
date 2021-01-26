@@ -28,3 +28,4 @@ Grafische Mapping Dokumentationen
 * [Patient in ICU](PatientInICU-Documentation)
 * [SOFA Score](SOFA-Score-Documentation)
 * [Laborbefund](Laborbefund-Documentation)
+* [BodyHeight->Körpergröße](documentation-bodyHeight)
