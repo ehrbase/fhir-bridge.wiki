@@ -30,3 +30,4 @@ Grafische Mapping Dokumentationen
 * [Laborbefund](Laborbefund-Documentation)
 * [BodyHeight->Körpergröße](documentation-bodyHeight)
 * [D4l Questionnaire Response](D4L-Documentation)
+* [Blutgasanalyse](Blutgas)
