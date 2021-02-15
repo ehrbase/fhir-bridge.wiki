@@ -29,6 +29,7 @@ Grafische Mapping Dokumentationen
 * [SOFA Score](SOFA-Score-Documentation)
 * [Laborbefund](Laborbefund-Documentation)
 * [BodyHeight->Körpergröße](documentation-bodyHeight)
+* [History of travel->Reiseaktivität](documentation-travelHistory)
 * [D4l Questionnaire Response](D4L-Documentation)
 * [Blutgasanalyse](Blutgas)
 * [GECCO_Personendaten](GECCO_Personendaten_documentation)
