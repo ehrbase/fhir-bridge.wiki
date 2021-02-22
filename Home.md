@@ -33,3 +33,5 @@ Grafische Mapping Dokumentationen
 * [D4l Questionnaire Response](D4L-Documentation)
 * [Blutgasanalyse](Blutgas)
 * [GECCO_Personendaten](GECCO_Personendaten_documentation)
+* [FiO2](FiO2_documentation)
+* [Heart Rate](Heart_Rate_documentation)
