@@ -1,4 +1,4 @@
-# BodyHeight->Körpergröße
+# HistoryOfTravel->Reiseaktivität
 
 Profile in [Simplifier](https://simplifier.net/forschungsnetzcovid-19/historyoftravel)
 
