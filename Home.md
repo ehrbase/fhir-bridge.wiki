@@ -37,3 +37,5 @@ Grafische Mapping Dokumentationen
 * [Heart Rate](Heart_Rate_documentation)
 * [Pulse Oximetry](Pulse_Oximetry_documentation)
 * [Radiology Report](Radiology_Report_documentation)
+* [Symptom](Symptom_documentation)
+* [Diagnose](Diagnose_documentation)
