@@ -24,19 +24,23 @@ Grafische Mapping Dokumentationen
 
 ### Fertige Dokus
 
+
 * [Blutdruck](Blood-Pressure-documentation)
-* [Patient in ICU](PatientInICU-Documentation)
-* [SOFA Score](SOFA-Score-Documentation)
-* [Laborbefund](Laborbefund-Documentation)
-* [BodyHeight->Körpergröße](documentation-bodyHeight)
-* [History of travel->Reiseaktivität](documentation-travelHistory)
-* [D4l Questionnaire Response](D4L-Documentation)
 * [Blutgasanalyse](Blutgas)
-* [GECCO_Personendaten](GECCO_Personendaten_documentation)
-* [GECCO_Virologischer_Befund](GECCO_Virologischer_Befund_mapping)
+* [BodyHeight->Körpergröße](documentation-bodyHeight)
+* [D4l Questionnaire Response](D4L-Documentation)
+* [Diagnose](Diagnose_documentation)
 * [FiO2](FiO2_documentation)
 * [Heart Rate](Heart_Rate_documentation)
+* [History of travel->Reiseaktivität](documentation-travelHistory)
+* [KnownExposureToCovid19 -> SarsCov2Exposition](documentation-knownExposure)
+* [Laborbefund](Laborbefund-Documentation)
+* [GECCO_Personendaten](GECCO_Personendaten_documentation)
+* [GECCO_Virologischer_Befund](GECCO_Virologischer_Befund_mapping)
+* [Patient in ICU](PatientInICU-Documentation)
 * [Pulse Oximetry](Pulse_Oximetry_documentation)
 * [Radiology Report](Radiology_Report_documentation)
+* [SOFA Score](SOFA-Score-Documentation)
 * [Symptom](Symptom_documentation)
-* [Diagnose](Diagnose_documentation)
+
+
