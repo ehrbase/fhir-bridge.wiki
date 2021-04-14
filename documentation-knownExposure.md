@@ -4,6 +4,6 @@
 - [Template](https://ckm.highmed.org/ckm/templates/1246.169.1186)
 
 ## Documentation
-- Documentation as [draw.io-File](https://github.com/ehrbase/fhir-bridge/wiki/files/KnownExposureToCovid19.xml) 
+- Documentation as [draw.io-File](https://github.com/ehrbase/fhir-bridge/wiki/files/KnownExposureToCovid19.drawio) 
 - Quick-View as [PDF](https://github.com/ehrbase/fhir-bridge/wiki/files/KnownExposureToCovid19.pdf)
 
