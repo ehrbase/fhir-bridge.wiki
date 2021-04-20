@@ -1,6 +1,19 @@
+⚠️ Work In Progress
+
+# FHIR Bridge
+
+## CORS Properties
 Key | Default Value | Description
 --- | ------------- | -----------
-`fhir-bridge.fhir.jpa.allow-external-references` | `true` | 
-`fhir-bridge.fhir.jpa.allow-inline-match-url-references` | `true` | 
-`fhir-bridge.fhir.jpa.auto-create-placeholder-references` | `true` | 
-`fhir-bridge.fhir.jpa.populate-identifier-in-auto-created-placeholder-references` | `true` | 
+`fhir-bridge.cors.allow-credential` | `false` | Whether credentials are supported.
+`fhir-bridge.cors.allowed-headers` |  `'*'` | Comma-separated list of headers to allow in a request. Default all.
+`fhir-bridge.cors.allowed-methods` | `'*'` | Comma-separated list of methods to allow. Default all.
+`fhir-bridge.cors.allowed-origins` | `'*'` | Comma-separated list of origins to allow. Default all.
+
+## Security Properties
+
+Key | Default Value | Description
+--- | ------------- | -----------
+`fhir-bridge.security.authentication-type` | `none` | The authentication type: `none`, `basic`, `oauth2` (Not yet implemented) .
+`fhir-bridge.security.basic.password` |  | Password for the default user.
+`fhir-bridge.security.basic.username` |  | Default username when `basic` is enabled.
