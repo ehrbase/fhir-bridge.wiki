@@ -25,9 +25,11 @@ Key | Default Value | Description
 `fhir-bridge.cors.allowed-origins` | `'*'` | Comma-separated list of origins to allow. Default all.
 
 ## Security Properties
-
+The following properties enables the configuration of the security mechanism implemented in the FHIR Bridge.
 Key | Default Value | Description
 --- | ------------- | -----------
 `fhir-bridge.security.authentication-type` | `none` | The authentication type: `none`, `basic`, `oauth2` (Not yet implemented) .
 `fhir-bridge.security.basic.password` |  | Password for the default user.
 `fhir-bridge.security.basic.username` |  | Default username when `basic` is enabled.
+`fhir-bridge.security.oauth2.jwk-set-uri` |  | JSON Web Key URI to use to verify the JWT token.
+`fhir-bridge.security.oauth2.jws-algorithm` | `RS256` | JSON Web Algorithm used for verifying the digital signatures.
