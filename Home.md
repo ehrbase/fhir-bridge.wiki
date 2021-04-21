@@ -28,6 +28,7 @@ Grafische Mapping Dokumentationen
 * [Blutdruck](Blood-Pressure-documentation)
 * [Blutgasanalyse](Blutgas)
 * [BodyHeight->Körpergröße](documentation-bodyHeight)
+* [ClinicalFrailty->KlinischeFrailty](documentation-clinicalFrailty)
 * [D4l Questionnaire Response](D4L-Documentation)
 * [Diagnose](Diagnose_documentation)
 * [FiO2](FiO2_documentation)
