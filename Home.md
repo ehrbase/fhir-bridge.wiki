@@ -33,10 +33,9 @@ Grafische Mapping Dokumentationen
 * [Laborbefund](Laborbefund-Documentation)
 * [GECCO_Personendaten](GECCO_Personendaten_documentation)
 * [GECCO_Virologischer_Befund](GECCO_Virologischer_Befund_mapping)
+* [Patient Discharge](PatientDischarge_documentation)
 * [Patient in ICU](PatientInICU-Documentation)
 * [Pulse Oximetry](Pulse_Oximetry_documentation)
 * [Radiology Report](Radiology_Report_documentation)
 * [SOFA Score](SOFA-Score-Documentation)
 * [Symptom](Symptom_documentation)
-
-
