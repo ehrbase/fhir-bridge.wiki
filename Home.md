@@ -26,6 +26,7 @@ Grafische Mapping Dokumentationen
 * [ClinicalFrailty->KlinischeFrailty](documentation-clinicalFrailty)
 * [D4l Questionnaire Response](D4L-Documentation)
 * [Diagnose](Diagnose_documentation)
+* [DNR](DNR_Anordnung_documentation)
 * [FiO2](FiO2_documentation)
 * [Heart Rate](Heart_Rate_documentation)
 * [History of travel->Reiseaktivität](documentation-travelHistory)
