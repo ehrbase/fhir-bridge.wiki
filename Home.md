@@ -24,6 +24,7 @@ Grafische Mapping Dokumentationen
 * [Blutgasanalyse](Blutgas)
 * [BodyHeight->Körpergröße](documentation-bodyHeight)
 * [ClinicalFrailty->KlinischeFrailty](documentation-clinicalFrailty)
+* [ClinicalTrialParticipation](ClinicalTrialParticipation_documentation)
 * [D4l Questionnaire Response](D4L-Documentation)
 * [Diagnose](Diagnose_documentation)
 * [DNR](DNR_Anordnung_documentation)
