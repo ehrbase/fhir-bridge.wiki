@@ -2,8 +2,15 @@
 
 ## Transactions
 * [Overview](https://github.com/ehrbase/fhir-bridge/wiki/Overview)
+* [AuditEvent](https://github.com/ehrbase/fhir-bridge/wiki/AuditEvent-Transactions)
 * [Condition](https://github.com/ehrbase/fhir-bridge/wiki/Condition-Transactions)
-* [Diagnostic Report](https://github.com/ehrbase/fhir-bridge/wiki/Diagnostic-Report)
+* [Consent](https://github.com/ehrbase/fhir-bridge/wiki/Consent-Transactions)
+* [DiagnosticReport](https://github.com/ehrbase/fhir-bridge/wiki/DiagnosticReport-Transactions)
+* [MedicationStatement](https://github.com/ehrbase/fhir-bridge/wiki/MedicationStatement-Transactions)
+* [Observation](https://github.com/ehrbase/fhir-bridge/wiki/Observation-Transactions)
+* [Patient](https://github.com/ehrbase/fhir-bridge/wiki/Patient-Transactions)
+* [Procedure](https://github.com/ehrbase/fhir-bridge/wiki/Procedure-Transactions)
+* [QuestionnaireResponse](https://github.com/ehrbase/fhir-bridge/wiki/QuestionnaireResponse-Transactions)
 
 ## Configuration
 * [Configuration Properties](https://github.com/ehrbase/fhir-bridge/wiki/Configuration-Properties)
