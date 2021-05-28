@@ -53,5 +53,5 @@ GET [base]/Condition/[id]/_history/[vid]
 ### search
 
 ```
- GET [base]/Condition{?[parameters]}
+GET [base]/Condition{?[parameters]}
 ```
