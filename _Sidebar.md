@@ -1,4 +1,4 @@
-# Table Of Contents
+# Table of Contents
 
 ## Transactions
 * [Condition](https://github.com/ehrbase/fhir-bridge/wiki/Condition)
