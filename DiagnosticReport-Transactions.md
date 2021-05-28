@@ -1,0 +1,44 @@
+## Provide DiagnosticReport
+
+### Profiles
+
+Profile | Description
+--------|------------
+[DiagnosticReport - Laborbefund](https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab) | 
+[Diagnostic Report Radiology](https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/diagnostic-report-radiology) | Radiological findings in the context of an infection with SARS-CoV-2.
+
+### create
+
+```
+POST [base]/DiagnosticReport
+```
+
+### update
+
+```
+PUT [base]/DiagnosticReport/[id]
+```
+
+```
+PUT [base]/DiagnosticReport?[parameters]
+```
+
+## Find DiagnosticReport
+
+### read
+
+```
+GET [base]/DiagnosticReport/[id]
+```
+
+### vread
+
+```
+GET [base]/DiagnosticReport/[id]/_history/[vid]
+```
+
+### search
+
+```
+GET [base]/DiagnosticReport{?[parameters]}
+```
