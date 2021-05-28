@@ -1,6 +1,7 @@
 # Table of Contents
 
 ## Transactions
+* [General](https://github.com/ehrbase/fhir-bridge/wiki/General)
 * [Condition](https://github.com/ehrbase/fhir-bridge/wiki/Condition)
 * [Diagnostic Report](https://github.com/ehrbase/fhir-bridge/wiki/Diagnostic-Report)
 
