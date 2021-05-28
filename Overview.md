@@ -10,7 +10,7 @@ If you want to have complete information regarding the interactions used by the 
 
 The FHIR Bridge is currently implementing transactions for the following resource types:
 
-* [AuditEvent](https://github.com/ehrbase/fhir-bridge/wiki/transactions/AuditEvent)
+* [AuditEvent](https://github.com/ehrbase/fhir-bridge/wiki/AuditEvent-Transactions)
 * [Condition](https://github.com/ehrbase/fhir-bridge/wiki/Condition-Transactions)
 * [Consent](https://github.com/ehrbase/fhir-bridge/wiki/Consent-Transactions)
 * [DiagnosticReport](https://github.com/ehrbase/fhir-bridge/wiki/DiagnosticReport-Transactions)
