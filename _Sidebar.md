@@ -1,6 +1,8 @@
 # Table Of Contents
 
-## FHIR Bridge Configuration
+## Transactions
+
+## Configuration
 * [Configuration Properties](https://github.com/ehrbase/fhir-bridge/wiki/Configuration-Properties)
 * [Terminology Validation](https://github.com/ehrbase/fhir-bridge/wiki/Terminology-Validation)
 
