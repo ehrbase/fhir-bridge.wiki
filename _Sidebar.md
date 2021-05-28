@@ -1,8 +1,8 @@
 # Table Of Contents
 
 ## Transactions
-* Condition
-* DiagnosticReport
+* [Condition](https://github.com/ehrbase/fhir-bridge/wiki/Condition)
+* [DiagnosticReport](https://github.com/ehrbase/fhir-bridge/wiki/DiagnosticReport)
 
 ## Configuration
 * [Configuration Properties](https://github.com/ehrbase/fhir-bridge/wiki/Configuration-Properties)
