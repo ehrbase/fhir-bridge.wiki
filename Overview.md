@@ -1,1 +1,44 @@
-# Overview
+This page provides some general information about the transactions supported by the FHIR Bridge.
+
+## RESTful Interactions
+
+All transactions are implemented based on interactions defined by the RESTful part of the FHIR specification.
+
+If you want to have complete information regarding the interactions used by the applicaton, please refer to the FHIR specification: http://hl7.org/fhir/http.html.
+
+## Supported Resources
+
+The FHIR Bridge is currently implementing transactions for the following resource types:
+
+* [AuditEvent](https://github.com/ehrbase/fhir-bridge/wiki/AuditEvent)
+* [Condition](https://github.com/ehrbase/fhir-bridge/wiki/Condition)
+* [Consent](https://github.com/ehrbase/fhir-bridge/wiki/Consent)
+* [DiagnosticReport](https://github.com/ehrbase/fhir-bridge/wiki/DiagnosticReport)
+* [MedicationStatement](https://github.com/ehrbase/fhir-bridge/wiki/DiagnosticReport)
+* [Observation](https://github.com/ehrbase/fhir-bridge/wiki/DiagnosticReport)
+* [Patient](https://github.com/ehrbase/fhir-bridge/wiki/Patient)
+* [Procedure](https://github.com/ehrbase/fhir-bridge/wiki/Procedure)
+
+## Transactions
+
+Except for the `AuditEvent` resource that only handles  `Find AuditEvent` transaction, all other resources support two transactions.
+
+### Provide [type]
+
+The `Provide [type]` transaction allows to create or update an existing FHIR resource in FHIR Bridge. It also handles the conversion between the FHIR resource and the corresponding openEHR Composition. Finally, it implements the persistence of the openEHR Composition using a remote EHRbase instance.
+
+This transaction relies on the following FHIR RESTful interactions:
+* `create`
+* `update`
+
+### Find [type]
+
+The `Find [type]` transaction allows to retrieve the FHIR resources stored in the FHIR Bridge.
+
+⚠️ There is no integration between the FHIR Bridge and EHRbase. The response returns by the application is built only based on the FHIR Bridge database.
+
+This transaction relies on the following FHIR RESTful interactions:
+* `read`
+* `vread`
+* `search`
+
