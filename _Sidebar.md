@@ -1,6 +1,8 @@
 # Table Of Contents
 
 ## Transactions
+* Condition
+* DiagnosticReport
 
 ## Configuration
 * [Configuration Properties](https://github.com/ehrbase/fhir-bridge/wiki/Configuration-Properties)
