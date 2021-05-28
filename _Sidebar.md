@@ -2,7 +2,7 @@
 
 ## Transactions
 * [Overview](https://github.com/ehrbase/fhir-bridge/wiki/Overview)
-* [Condition](https://github.com/ehrbase/fhir-bridge/wiki/Condition)
+* [Condition](https://github.com/ehrbase/fhir-bridge/wiki/Condition-Transactions)
 * [Diagnostic Report](https://github.com/ehrbase/fhir-bridge/wiki/Diagnostic-Report)
 
 ## Configuration
