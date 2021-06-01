@@ -39,6 +39,10 @@ GET [base]/Patient/[id]
 GET [base]/Patient/[id]/_history/[vid]
 ```
 
+## Search Parameters
+
+The list of search parameters for this resource is available [here](https://www.hl7.org/fhir/patient.html#search).
+
 ### search
 
 ```
