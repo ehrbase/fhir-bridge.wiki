@@ -1,6 +1,9 @@
 ## Provide MedicationStatement
 
-### Profiles
+### Usage
+Only [`MedicationStatement`](https://www.hl7.org/fhir/medicationstatement.html) resources using profiles listed bellow are supported.
+
+#### Profiles
 
 Profile | Description
 --------|------------
