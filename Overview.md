@@ -1,10 +1,4 @@
-This page provides some general information about the transactions supported by the FHIR Bridge.
-
-## RESTful Interactions
-
-All transactions are implemented based on interactions defined by the RESTful part of the FHIR specification.
-
-If you want to have complete information regarding the interactions used by the applicaton, please refer to the FHIR specification: http://hl7.org/fhir/http.html.
+This page provides some general information about the resources supported by the FHIR Bridge.
 
 ## Supported Resources
 
@@ -19,6 +13,12 @@ The FHIR Bridge is currently implementing transactions for the following resourc
 * [Patient](https://github.com/ehrbase/fhir-bridge/wiki/Patient)
 * [Procedure](https://github.com/ehrbase/fhir-bridge/wiki/Procedure)
 * [QuestionnaireResponse](https://github.com/ehrbase/fhir-bridge/wiki/QuestionnaireResponse)
+
+## RESTful Interactions
+
+All transactions are implemented based on interactions defined by the RESTful part of the FHIR specification.
+
+If you want to have complete information regarding the interactions used by the applicaton, please refer to the FHIR specification: http://hl7.org/fhir/http.html.
 
 ## Transactions
 
