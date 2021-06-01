@@ -1,4 +1,4 @@
-## Provide Observation
+## Provide Patient
 
 ### Profiles
 
@@ -22,7 +22,7 @@ PUT [base]/Patient/[id]
 PUT [base]/Patient?[parameters]
 ```
 
-## Find Observation
+## Find Patient
 
 ### read
 
