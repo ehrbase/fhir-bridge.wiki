@@ -1,16 +1,16 @@
 # Table of Contents
 
-## Transactions
+## Resources
 * [Overview](https://github.com/ehrbase/fhir-bridge/wiki/Overview)
-* [AuditEvent](https://github.com/ehrbase/fhir-bridge/wiki/AuditEvent-Transactions)
-* [Condition](https://github.com/ehrbase/fhir-bridge/wiki/Condition-Transactions)
-* [Consent](https://github.com/ehrbase/fhir-bridge/wiki/Consent-Transactions)
-* [DiagnosticReport](https://github.com/ehrbase/fhir-bridge/wiki/DiagnosticReport-Transactions)
-* [MedicationStatement](https://github.com/ehrbase/fhir-bridge/wiki/MedicationStatement-Transactions)
-* [Observation](https://github.com/ehrbase/fhir-bridge/wiki/Observation-Transactions)
-* [Patient](https://github.com/ehrbase/fhir-bridge/wiki/Patient-Transactions)
-* [Procedure](https://github.com/ehrbase/fhir-bridge/wiki/Procedure-Transactions)
-* [QuestionnaireResponse](https://github.com/ehrbase/fhir-bridge/wiki/QuestionnaireResponse-Transactions)
+* [AuditEvent](https://github.com/ehrbase/fhir-bridge/wiki/AuditEvent)
+* [Condition](https://github.com/ehrbase/fhir-bridge/wiki/Condition)
+* [Consent](https://github.com/ehrbase/fhir-bridge/wiki/Consent)
+* [DiagnosticReport](https://github.com/ehrbase/fhir-bridge/wiki/DiagnosticReport)
+* [MedicationStatement](https://github.com/ehrbase/fhir-bridge/wiki/MedicationStatement)
+* [Observation](https://github.com/ehrbase/fhir-bridge/wiki/Observation)
+* [Patient](https://github.com/ehrbase/fhir-bridge/wiki/Patient)
+* [Procedure](https://github.com/ehrbase/fhir-bridge/wiki/Procedure)
+* [QuestionnaireResponse](https://github.com/ehrbase/fhir-bridge/wiki/QuestionnaireResponse)
 
 ## Configuration
 * [Configuration Properties](https://github.com/ehrbase/fhir-bridge/wiki/Configuration-Properties)
