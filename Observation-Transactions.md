@@ -1,6 +1,9 @@
 ## Provide Observation
 
-### Profiles
+### Usage
+Only [`Observation`](https://www.hl7.org/fhir/observsation.html) resources using profiles listed bellow are supported.
+
+#### Profiles
 
 Profile | Description
 --------|------------
