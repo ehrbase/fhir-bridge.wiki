@@ -1,5 +1,10 @@
 ## Provide Conditon
 
+### Usage
+Compliant [`Condition`](https://www.hl7.org/fhir/condition.html) resources are supported as well as the ones using profiles listed bellow.
+
+#### Profiles
+
 ### Profiles
 
 Profile | Description
