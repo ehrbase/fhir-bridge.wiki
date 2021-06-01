@@ -60,3 +60,7 @@ GET [base]/Condition/[id]/_history/[vid]
 ```
 GET [base]/Condition{?[parameters]}
 ```
+
+## Search Parameters
+
+The list of search parameters for this resource is available [here](https://www.hl7.org/fhir/condition.html#search).
