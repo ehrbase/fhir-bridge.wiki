@@ -1,10 +1,7 @@
 ## Provide QuestionnaireResponse
 
-### Profiles
-
-Profile | Description
---------|------------
-[Default](https://www.hl7.org/fhir/questionnaireresponse.html) | 
+### Usage
+Compliant [`QuestionnaireResponse`](https://www.hl7.org/fhir/questionnaireresponse.html) are supported.
 
 ### create
 
