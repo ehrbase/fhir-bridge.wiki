@@ -1,6 +1,7 @@
 ## Provide Procedure
 
-### Profiles
+### Usage
+Only [`Condition`](https://www.hl7.org/fhir/condition.html) resources using profiles listed bellow are supported.
 
 Profile | Description
 --------|------------
