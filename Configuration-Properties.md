@@ -16,14 +16,6 @@ Key | Default Value | Description
 `fhir-bridge.debug.enabled` | `false` | Enable debug.
 `fhir-bridge.debug.mapping-output-directory` |  `${java.io.tmpdir}/mappings` | Location of the output mapping file.
 
-## CORS Properties
-Key | Default Value | Description
---- | ------------- | -----------
-`fhir-bridge.cors.allow-credential` | `false` | Whether credentials are supported.
-`fhir-bridge.cors.allowed-headers` |  `'*'` | Comma-separated list of headers to allow in a request. Default all.
-`fhir-bridge.cors.allowed-methods` | `'*'` | Comma-separated list of methods to allow. Default all.
-`fhir-bridge.cors.allowed-origins` | `'*'` | Comma-separated list of origins to allow. Default all.
-
 ## Security Properties
 The following properties enables the configuration of the security mechanism implemented in the FHIR Bridge.
 Key | Default Value | Description
