@@ -1,7 +1,7 @@
 ## Provide QuestionnaireResponse
 
 ### Usage
-Compliant [`QuestionnaireResponse`](https://www.hl7.org/fhir/questionnaireresponse.html) are supported.
+Compliant [`QuestionnaireResponse`](https://www.hl7.org/fhir/questionnaireresponse.html) resources are supported.
 
 ### create
 
