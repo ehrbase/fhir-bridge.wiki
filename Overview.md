@@ -36,7 +36,7 @@ This transaction relies on the following FHIR RESTful interactions:
 
 The `Find [type]` transaction allows to retrieve the FHIR resources stored in the FHIR Bridge.
 
-⚠️ There is no integration between the FHIR Bridge and EHRbase. The response returns by the application is built only based on the FHIR Bridge database.
+⚠️ There is no connection between the FHIR Bridge and EHRbase involved in those transactions. The response returns by the application is built only based on the FHIR Bridge database.
 
 This transaction relies on the following FHIR RESTful interactions:
 * `read`
