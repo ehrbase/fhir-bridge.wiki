@@ -3,6 +3,8 @@
 ### Usage
 Only [`Condition`](https://www.hl7.org/fhir/condition.html) resources using profiles listed bellow are supported.
 
+#### Profiles
+
 Profile | Description
 --------|------------
 [Apheresis](https://www.netzwerk-universitaetsmedizin.de/fhir/StructureDefinition/apheresis) | Apheresis procedures.
