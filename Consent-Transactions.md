@@ -1,6 +1,9 @@
 ## Provide Consent
 
-### Profiles
+### Usage
+Only [`Consent`](https://www.hl7.org/fhir/consent.html) resources using profiles listed bellow are supported.
+
+#### Profiles
 
 Profile | Description
 --------|------------
