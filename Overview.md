@@ -43,3 +43,6 @@ This transaction relies on the following FHIR RESTful interactions:
 * `vread`
 * `search`
 
+### Examples
+
+A Postman Collection that contains some examples for each resources and trancatoions is available in `./config/postman/fhir-bridge.postman_collection.json`
