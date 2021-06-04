@@ -4,7 +4,7 @@
 
 Compliant [`Condition`](https://www.hl7.org/fhir/condition.html) resources are supported as well as the ones using profiles listed bellow.
 
-#### Profiles
+#### Supported Profiles
 
 Profile | Description
 --------|------------
