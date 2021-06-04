@@ -3,7 +3,7 @@
 ### Usage
 Only [`Observation`](https://www.hl7.org/fhir/observsation.html) resources using profiles listed bellow are supported.
 
-#### Profiles
+#### Supported Profiles
 
 Profile | Description
 --------|------------
