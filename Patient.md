@@ -3,7 +3,7 @@
 ### Usage
 Only [`Patient`](https://www.hl7.org/fhir/patient.html) resources using profiles listed bellow are supported.
 
-#### Profiles
+#### Supported Profiles
 
 Profile | Description
 --------|------------
