@@ -31,6 +31,19 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 | `fhir-bridge.ehrbase.template.prefix` |  `classpath:/opt/` | Location of the openEHR templates |
 | `fhir-bridge.ehrbase.template.force-update` |  `false` | Wether existing templates have to be updated during application startup.<br/>***This requires to have the Admin API enabled on EHRbase***. |
 
+### FHIR Properties
+
+| Key | Default Value | Description |
+| --- | ------------- | ----------- |
+| `fhir-bridge.fhir.jpa.allow-external-references` | `true` | Specify wether resources may have references to external servers. |
+| `fhir-bridge.fhir.jpa.allow-inline-match-url-references` | `true` | Specify wether references containing match URLs be resolved and replaced in create and update operations. |
+| `fhir-bridge.fhir.jpa.auto-create-placeholder-references` | `true` | Specify wether a placeholder resource will be created when a resource has a reference to another local resource that does not exist. |
+| `fhir-bridge.fhir.jpa.populate-identifier-in-auto-created-placeholder-references` | `true` |  Specify wether the identifier will be copied to the target resource if the source reference has an identifier populated. |
+| `fhir-bridge.fhir.validation.any-extensions-allowed` | `true` | Wether extensions which are not known will pass the validation. |
+| `fhir-bridge.fhir.validation.error-for-unknown-profiles` | `false` | Wether profiles which are not known will fail the validation. |
+| `fhir-bridge.fhir.validation.failed-on-severity` | `error` | Specify the severity at which an issue detected by the validator will fail the request. |
+| `fhir-bridge.fhir.validation.terminology.` | `error` | Specify the severity at which an issue detected by the validator will fail the request. |
+| `fhir-bridge.fhir.validation.failed-on-severity` | `error` | Specify the severity at which an issue detected by the validator will fail the request. |
 ### Security Properties
 
 Key | Default Value | Description
