@@ -44,6 +44,7 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 | `fhir-bridge.fhir.validation.failed-on-severity` | `error` | Specify the severity at which an issue detected by the validator will fail the request. |
 | `fhir-bridge.fhir.validation.terminology.` | `none` | Terminology validation mode: `internal`, `remote`, `mixed`, `none` |
 | `fhir-bridge.fhir.validation.terminology.server-base-url` |  | Base URL of the server used for the terminology validation. |
+
 ### Security Properties
 
 Key | Default Value | Description
@@ -55,3 +56,25 @@ Key | Default Value | Description
 `fhir-bridge.security.oauth2.jws-algorithm` | `RS256` | JSON Web Algorithm used for verifying the digital signatures.
 
 ## Spring Boot Application Properties
+
+The complete documentation regarding the application properties available in Spring Boot is available on the [official website](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#application-properties).
+
+### Core Properties
+
+| Key | Default Value | Description |
+| --- | ------------- | ----------- |
+| `logging.file.name` | | Location of the log file. |
+| `logging.file.path` | | Log file name. Names can be an exact location or relative to the current directory. |
+| `logging.group.*` |  | Log groups to quickly change multiple loggers at the same time. |
+| `logging.level.*` |  | Log levels severity mapping. |
+| `logging.logback.rollingpolicy.max-file-size` | `10MB` | Maximum log file size. |
+| `logging.logback.rollingpolicy.max-history` | `7` | Maximum number of days archive log files are kept. |
+| `logging.logback.rollingpolicy.total-size-cap` | `0B` | Total size of log backups to be kept. |
+| `spring.application.name` | `FHIR Bridge App` | Application name. |
+
+### Server Properties
+
+| Key | Default Value | Description |
+| --- | ------------- | ----------- |
+| `server.port` | `8888` | Server HTTP port. |
+| `server.servlet.context-path` | `/fhir-bridge` | Context path of the application. |
