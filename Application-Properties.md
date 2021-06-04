@@ -1,6 +1,6 @@
 The FHIR Bridge is built on top of several frameworks including Spring Boot, HAPI FHIR and Open eHealth Integration Platform. As a result, the application uses or allows to configure some the application properties supported by those frameworks.
 
-## FHIR Bridge Application Properties
+## FHIR Bridge
 
 ### CORS Properties
 
@@ -55,7 +55,7 @@ Key | Default Value | Description
 `fhir-bridge.security.oauth2.jwk-set-uri` |  | JSON Web Key URI to use to verify the JWT token.
 `fhir-bridge.security.oauth2.jws-algorithm` | `RS256` | JSON Web Algorithm used for verifying the digital signatures.
 
-## Spring Boot Application Properties
+## Spring Boot
 
 The complete documentation regarding the application properties available in Spring Boot is available on the [official website](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#application-properties).
 
@@ -87,3 +87,13 @@ The complete documentation regarding the application properties available in Spr
 | --- | ------------- | ----------- |
 | `server.port` | `8888` | Server HTTP port. |
 | `server.servlet.context-path` | `/fhir-bridge` | Context path of the application. |
+
+## Open eHealth Integration Platform
+
+### Audit Properties
+
+| `ipf.atna.audit-enabled` | `true` | Whether auditing is enabled. |
+| `ipf.atna.audit-repository-host` | `localhost`| Host of the ATNA repository to send the events to. |
+| `ipf.atna.audit-repository-port` | `3001` | Port of the ATNA repository to send the events to. |
+| `ipf.atna.audit-source-id` | `${spring.application.name}` | Source ID for ATNA events. |
+| `ipf.atna.audit-value-if-missing` | `UNKNOWN` | Value used for mandatory audit attributes that are not set. |
