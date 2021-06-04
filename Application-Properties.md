@@ -45,6 +45,19 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 | `fhir-bridge.fhir.validation.terminology.` | `none` | Terminology validation mode: `internal`, `remote`, `mixed`, `none` |
 | `fhir-bridge.fhir.validation.terminology.server-base-url` |  | Base URL of the server used for the terminology validation. |
 
+### HTTP Client Properties
+
+| Key | Default Value | Description |
+| --- | ------------- | ----------- |
+| `fhir-bridge.http-client.ssl.enabled` | `false` | Whether to enable Two-Way SSL support. |
+| `fhir-bridge.http-client.ssl.key-password` |  | Password used to access the key in the key store. |
+| `fhir-bridge.http-client.ssl.key-store` |  | Path to the key store that holds the SSL certificate. |
+| `fhir-bridge.http-client.ssl.key-store-password` |  | Password used to access the key store. |
+| `fhir-bridge.http-client.ssl.key-store-type` |  | Type of the key store. |
+| `fhir-bridge.http-client.ssl.trust-store` |  | Trust store that holds SSL certificates. |
+| `fhir-bridge.http-client.ssl.trust-store-password` |  | Password used to access the trust store. |
+| `fhir-bridge.http-client.ssl.trust-store-type` |  | Type of the trust store. |
+
 ### Security Properties
 
 Key | Default Value | Description
