@@ -40,3 +40,5 @@ Key | Default Value | Description
 `fhir-bridge.security.basic.username` |  | Default username when `basic` is enabled.
 `fhir-bridge.security.oauth2.jwk-set-uri` |  | JSON Web Key URI to use to verify the JWT token.
 `fhir-bridge.security.oauth2.jws-algorithm` | `RS256` | JSON Web Algorithm used for verifying the digital signatures.
+
+## Spring Boot Application Properties
