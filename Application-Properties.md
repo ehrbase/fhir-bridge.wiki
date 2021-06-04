@@ -72,6 +72,15 @@ The complete documentation regarding the application properties available in Spr
 | `logging.logback.rollingpolicy.total-size-cap` | `0B` | Total size of log backups to be kept. |
 | `spring.application.name` | `FHIR Bridge App` | Application name. |
 
+### Data Properties
+
+| Key | Default Value | Description |
+| --- | ------------- | ----------- |
+| `spring.datasource.password` |  | Login password of the database. |
+| `spring.datasource.url` |  | JDBC URL of the database. |
+| `spring.datasource.username` |  | Login username of the database. |
+| `spring.jpa.properties.*` |  | Additional native properties to set on the JPA provider. |
+
 ### Server Properties
 
 | Key | Default Value | Description |
