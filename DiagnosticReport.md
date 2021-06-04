@@ -3,7 +3,7 @@
 ### Usage
 Only [`DiagnosticReport`](https://www.hl7.org/fhir/diagnosticreport.html) resources using profiles listed bellow are supported.
 
-#### Profiles
+#### Supported Profiles
 
 Profile | Description
 --------|------------
