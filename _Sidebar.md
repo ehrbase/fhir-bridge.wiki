@@ -13,7 +13,7 @@
 * [QuestionnaireResponse](https://github.com/ehrbase/fhir-bridge/wiki/QuestionnaireResponse)
 
 ## Configuration
-* [Configuration Properties](https://github.com/ehrbase/fhir-bridge/wiki/Configuration-Properties)
+* [Application Properties](https://github.com/ehrbase/fhir-bridge/wiki/Application-Properties)
 * [Terminology Validation](https://github.com/ehrbase/fhir-bridge/wiki/Terminology-Validation)
 
 ## Coding Standard
