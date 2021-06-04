@@ -92,6 +92,8 @@ The complete documentation regarding the application properties available in Spr
 
 ### Audit Properties
 
+| Key | Default Value | Description |
+| --- | ------------- | ----------- |
 | `ipf.atna.audit-enabled` | `true` | Whether auditing is enabled. |
 | `ipf.atna.audit-repository-host` | `localhost`| Host of the ATNA repository to send the events to. |
 | `ipf.atna.audit-repository-port` | `3001` | Port of the ATNA repository to send the events to. |
