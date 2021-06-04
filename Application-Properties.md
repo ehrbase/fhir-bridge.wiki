@@ -42,8 +42,8 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 | `fhir-bridge.fhir.validation.any-extensions-allowed` | `true` | Wether extensions which are not known will pass the validation. |
 | `fhir-bridge.fhir.validation.error-for-unknown-profiles` | `false` | Wether profiles which are not known will fail the validation. |
 | `fhir-bridge.fhir.validation.failed-on-severity` | `error` | Specify the severity at which an issue detected by the validator will fail the request. |
-| `fhir-bridge.fhir.validation.terminology.` | `error` | Specify the severity at which an issue detected by the validator will fail the request. |
-| `fhir-bridge.fhir.validation.failed-on-severity` | `error` | Specify the severity at which an issue detected by the validator will fail the request. |
+| `fhir-bridge.fhir.validation.terminology.` | `none` | Terminology validation mode: `internal`, `remote`, `mixed`, `none` |
+| `fhir-bridge.fhir.validation.terminology.server-base-url` |  | Base URL of the server used for the terminology validation. |
 ### Security Properties
 
 Key | Default Value | Description
