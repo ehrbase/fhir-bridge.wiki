@@ -1,0 +1,219 @@
+date range
+
+curl --request GET \
+  --url 'http://localhost:8888/fhir-bridge/fhir/DiagnosticReport?_profile=https%3A%2F%2Fwww.medizininformatik-initiative.de%2Ffhir%2Fcore%2Fmodul-labor%2FStructureDefinition%2FDiagnosticReportLab&date=gt2018-11-19&date=lt2020-07-08' \
+  --header 'prefer: return=representation'
+
+
+identifier
+
+curl --request GET \
+  --url 'http://localhost:8888/fhir-bridge/fhir/DiagnosticReport?_profile=https%3A%2F%2Fwww.medizininformatik-initiative.de%2Ffhir%2Fcore%2Fmodul-labor%2FStructureDefinition%2FDiagnosticReportLab&identifier=0987654666' \
+  --header 'prefer: return=representation'
+
+
+category
+
+curl --request GET \
+  --url 'http://localhost:8888/fhir-bridge/fhir/DiagnosticReport?_profile=https%3A%2F%2Fwww.medizininformatik-initiative.de%2Ffhir%2Fcore%2Fmodul-labor%2FStructureDefinition%2FDiagnosticReportLab&category=26436-6' \
+  --header 'prefer: return=representation'
+
+
+code
+
+curl --request GET \
+  --url 'http://localhost:8888/fhir-bridge/fhir/DiagnosticReport?_profile=https%3A%2F%2Fwww.medizininformatik-initiative.de%2Ffhir%2Fcore%2Fmodul-labor%2FStructureDefinition%2FDiagnosticReportLab&code=11502-2' \
+  --header 'prefer: return=representation'
+
+
+status
+
+curl --request GET \
+  --url 'http://localhost:8888/fhir-bridge/fhir/DiagnosticReport?_profile=https%3A%2F%2Fwww.medizininformatik-initiative.de%2Ffhir%2Fcore%2Fmodul-labor%2FStructureDefinition%2FDiagnosticReportLab&status=final' \
+  --header 'prefer: return=representation'
+
+
+subject.identifier (chained)
+
+curl --request GET \
+  --url 'http://localhost:8888/fhir-bridge/fhir/DiagnosticReport?_profile=https%3A%2F%2Fwww.medizininformatik-initiative.de%2Ffhir%2Fcore%2Fmodul-labor%2FStructureDefinition%2FDiagnosticReportLab&subject.identifier=07f602e0-579e-4fe3-95af-381728bf0d49' \
+  --header 'prefer: return=representation'
+
+
+
+
+SQL Error: 50000, SQLState: HY000
+2021-06-24 18:57:00.375 ERROR 2381 --- [io-8888-exec-10] o.h.engine.jdbc.spi.SqlExceptionHelper   : General error: "java.lang.NullPointerException"; SQL statement:
+select search0_.PID as pid1_17_0_, myincludes1_.PID as pid1_18_1_, search0_.CREATED as created2_17_0_, search0_.SEARCH_DELETED as search_d3_17_0_, search0_.EXPIRY_OR_NULL as expiry_o4_17_0_, search0_.FAILURE_CODE as failure_5_17_0_, search0_.FAILURE_MESSAGE as failure_6_17_0_, search0_.LAST_UPDATED_HIGH as last_upd7_17_0_, search0_.LAST_UPDATED_LOW as last_upd8_17_0_, search0_.NUM_BLOCKED as num_bloc9_17_0_, search0_.NUM_FOUND as num_fou10_17_0_, search0_.PREFERRED_PAGE_SIZE as preferr11_17_0_, search0_.RESOURCE_ID as resourc12_17_0_, search0_.RESOURCE_TYPE as resourc13_17_0_, search0_.SEARCH_PARAM_MAP as search_14_17_0_, search0_.SEARCH_QUERY_STRING as search_15_17_0_, search0_.SEARCH_QUERY_STRING_HASH as search_16_17_0_, search0_.SEARCH_TYPE as search_17_17_0_, search0_.SEARCH_STATUS as search_18_17_0_, search0_.TOTAL_COUNT as total_c19_17_0_, search0_.SEARCH_UUID as search_20_17_0_, search0_.OPTLOCK_VERSION as optlock21_17_0_, myincludes1_.SEARCH_INCLUDE as search_i2_18_1_, myincludes1_.INC_RECURSE as inc_recu3_18_1_, myincludes1_.REVINCLUDE as revinclu4_18_1_, myincludes1_.SEARCH_PID as search_p5_18_1_, myincludes1_.SEARCH_PID as search_p5_18_0__, myincludes1_.PID as pid1_18_0__ from HFJ_SEARCH search0_ left outer join HFJ_SEARCH_INCLUDE myincludes1_ on search0_.PID=myincludes1_.SEARCH_PID where search0_.SEARCH_UUID=? [50000-200]
+2021-06-24 18:57:00.613 ERROR 2381 --- [io-8888-exec-10] o.a.c.p.e.DefaultErrorHandler            : Failed delivery for (MessageId: 4CA8B2436E30CD4-0000000000000042 on ExchangeId: 4CA8B2436E30CD4-0000000000000042). Exhausted after delivery attempt: 1 caught: org.springframework.orm.jpa.JpaSystemException: org.hibernate.exception.GenericJDBCException: could not extract ResultSet; nested exception is javax.persistence.PersistenceException: org.hibernate.exception.GenericJDBCException: could not extract ResultSet. Processed by failure processor: FatalFallbackErrorHandler[Channel[DelegateSync[org.ehrbase.fhirbridge.camel.processor.DefaultExceptionHandler@4a6ac443]]]
+2021-06-24 18:57:00.700 ERROR 2381 --- [io-8888-exec-10] c.u.f.r.s.i.ExceptionHandlingInterceptor : Failure during REST processing
+
+ca.uhn.fhir.rest.server.exceptions.InternalErrorException: Unexpected server error
+	at org.openehealth.ipf.platform.camel.ihe.fhir.core.FhirConsumer.runRoute(FhirConsumer.java:203) ~[ipf-platform-camel-ihe-fhir-core-4.0.1.jar!/:na]
+	at org.openehealth.ipf.platform.camel.ihe.fhir.core.FhirConsumer.handleInRoute(FhirConsumer.java:165) ~[ipf-platform-camel-ihe-fhir-core-4.0.1.jar!/:na]
+	at org.openehealth.ipf.platform.camel.ihe.fhir.core.FhirConsumer.handleBundleRequest(FhirConsumer.java:122) ~[ipf-platform-camel-ihe-fhir-core-4.0.1.jar!/:na]
+	at org.openehealth.ipf.commons.ihe.fhir.AbstractBundleProvider.obtainResources(AbstractBundleProvider.java:53) ~[ipf-commons-ihe-fhir-core-4.0.1.jar!/:na]
+	at org.openehealth.ipf.commons.ihe.fhir.LazyBundleProvider.getPartialResult(LazyBundleProvider.java:102) ~[ipf-commons-ihe-fhir-core-4.0.1.jar!/:na]
+	at org.openehealth.ipf.commons.ihe.fhir.LazyBundleProvider.getResources(LazyBundleProvider.java:84) ~[ipf-commons-ihe-fhir-core-4.0.1.jar!/:na]
+	at ca.uhn.fhir.rest.server.method.BaseResourceReturningMethodBinding.createBundleFromBundleProvider(BaseResourceReturningMethodBinding.java:166) ~[hapi-fhir-server-5.3.3.jar!/:na]
+	at ca.uhn.fhir.rest.server.method.BaseResourceReturningMethodBinding.doInvokeServer(BaseResourceReturningMethodBinding.java:335) ~[hapi-fhir-server-5.3.3.jar!/:na]
+	at ca.uhn.fhir.rest.server.method.BaseResourceReturningMethodBinding.invokeServer(BaseResourceReturningMethodBinding.java:380) ~[hapi-fhir-server-5.3.3.jar!/:na]
+	at ca.uhn.fhir.rest.server.RestfulServer.handleRequest(RestfulServer.java:1084) ~[hapi-fhir-server-5.3.3.jar!/:na]
+	at ca.uhn.fhir.rest.server.RestfulServer.doGet(RestfulServer.java:380) ~[hapi-fhir-server-5.3.3.jar!/:na]
+	at ca.uhn.fhir.rest.server.RestfulServer.service(RestfulServer.java:1794) ~[hapi-fhir-server-5.3.3.jar!/:na]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:733) ~[tomcat-embed-core-9.0.46.jar!/:4.0.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-9.0.46.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-5.3.7.jar!/:5.3.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) ~[spring-web-5.3.7.jar!/:5.3.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-5.3.7.jar!/:5.3.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) ~[spring-web-5.3.7.jar!/:5.3.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:96) ~[spring-boot-actuator-2.5.0.jar!/:2.5.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) ~[spring-web-5.3.7.jar!/:5.3.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-5.3.7.jar!/:5.3.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) ~[spring-web-5.3.7.jar!/:5.3.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-5.3.7.jar!/:5.3.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) ~[spring-web-5.3.7.jar!/:5.3.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:202) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:542) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:143) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:374) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:893) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1707) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-9.0.46.jar!/:na]
+	at java.base/java.lang.Thread.run(Thread.java:834) ~[na:na]
+Caused by: org.springframework.orm.jpa.JpaSystemException: org.hibernate.exception.GenericJDBCException: could not extract ResultSet; nested exception is javax.persistence.PersistenceException: org.hibernate.exception.GenericJDBCException: could not extract ResultSet
+	at org.springframework.orm.jpa.EntityManagerFactoryUtils.convertJpaAccessExceptionIfPossible(EntityManagerFactoryUtils.java:408) ~[spring-orm-5.3.7.jar!/:5.3.7]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:552) ~[spring-orm-5.3.7.jar!/:5.3.7]
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:242) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:152) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:145) ~[spring-data-jpa-2.5.1.jar!/:2.5.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:215) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at com.sun.proxy.$Proxy204.findByUuidAndFetchIncludes(Unknown Source) ~[na:na]
+	at ca.uhn.fhir.jpa.search.cache.DatabaseSearchCacheSvcImpl.fetchByUuid(DatabaseSearchCacheSvcImpl.java:108) ~[hapi-fhir-jpaserver-base-5.3.3.jar!/:na]
+	at ca.uhn.fhir.jpa.search.cache.DatabaseSearchCacheSvcImpl$$FastClassBySpringCGLIB$$f9ac20c0.invoke(<generated>) ~[hapi-fhir-jpaserver-base-5.3.3.jar!/:na]
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218) ~[spring-core-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:779) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:388) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:692) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at ca.uhn.fhir.jpa.search.cache.DatabaseSearchCacheSvcImpl$$EnhancerBySpringCGLIB$$7f530af6.fetchByUuid(<generated>) ~[hapi-fhir-jpaserver-base-5.3.3.jar!/:na]
+	at ca.uhn.fhir.jpa.search.PersistedJpaBundleProvider.ensureSearchEntityLoaded(PersistedJpaBundleProvider.java:230) ~[hapi-fhir-jpaserver-base-5.3.3.jar!/:na]
+	at ca.uhn.fhir.jpa.search.PersistedJpaBundleProvider$1.doInTransactionWithoutResult(PersistedJpaBundleProvider.java:269) ~[hapi-fhir-jpaserver-base-5.3.3.jar!/:na]
+	at org.springframework.transaction.support.TransactionCallbackWithoutResult.doInTransaction(TransactionCallbackWithoutResult.java:36) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:140) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at ca.uhn.fhir.jpa.search.PersistedJpaBundleProvider.getResources(PersistedJpaBundleProvider.java:266) ~[hapi-fhir-jpaserver-base-5.3.3.jar!/:na]
+	at org.ehrbase.fhirbridge.camel.processor.FindResourceProcessor.handleSearchOperation(FindResourceProcessor.java:73) ~[classes!/:na]
+	at org.ehrbase.fhirbridge.camel.processor.FindResourceProcessor.process(FindResourceProcessor.java:55) ~[classes!/:na]
+	at org.apache.camel.support.processor.DelegateSyncProcessor.process(DelegateSyncProcessor.java:66) ~[camel-support-3.7.3.jar!/:3.7.3]
+	at org.apache.camel.processor.errorhandler.RedeliveryErrorHandler$RedeliveryTask.doRun(RedeliveryErrorHandler.java:714) ~[camel-core-processor-3.7.3.jar!/:3.7.3]
+	at org.apache.camel.processor.errorhandler.RedeliveryErrorHandler$RedeliveryTask.run(RedeliveryErrorHandler.java:623) ~[camel-core-processor-3.7.3.jar!/:3.7.3]
+	at org.apache.camel.impl.engine.DefaultReactiveExecutor$Worker.schedule(DefaultReactiveExecutor.java:148) ~[camel-base-engine-3.7.3.jar!/:3.7.3]
+	at org.apache.camel.impl.engine.DefaultReactiveExecutor.scheduleMain(DefaultReactiveExecutor.java:60) ~[camel-base-engine-3.7.3.jar!/:3.7.3]
+	at org.apache.camel.processor.Pipeline.process(Pipeline.java:147) ~[camel-core-processor-3.7.3.jar!/:3.7.3]
+	at org.apache.camel.impl.engine.CamelInternalProcessor.process(CamelInternalProcessor.java:312) ~[camel-base-engine-3.7.3.jar!/:3.7.3]
+	at org.apache.camel.impl.engine.DefaultAsyncProcessorAwaitManager.process(DefaultAsyncProcessorAwaitManager.java:83) ~[camel-base-engine-3.7.3.jar!/:3.7.3]
+	at org.apache.camel.support.AsyncProcessorSupport.process(AsyncProcessorSupport.java:41) ~[camel-support-3.7.3.jar!/:3.7.3]
+	at org.openehealth.ipf.platform.camel.ihe.fhir.core.FhirConsumer.runRoute(FhirConsumer.java:192) ~[ipf-platform-camel-ihe-fhir-core-4.0.1.jar!/:na]
+	... 53 common frames omitted
+Caused by: javax.persistence.PersistenceException: org.hibernate.exception.GenericJDBCException: could not extract ResultSet
+	at org.hibernate.internal.ExceptionConverterImpl.convert(ExceptionConverterImpl.java:154) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.query.internal.AbstractProducedQuery.list(AbstractProducedQuery.java:1613) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.query.internal.AbstractProducedQuery.getSingleResult(AbstractProducedQuery.java:1652) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.springframework.data.jpa.repository.query.JpaQueryExecution$SingleEntityExecution.doExecute(JpaQueryExecution.java:196) ~[spring-data-jpa-2.5.1.jar!/:2.5.1]
+	at org.springframework.data.jpa.repository.query.JpaQueryExecution.execute(JpaQueryExecution.java:88) ~[spring-data-jpa-2.5.1.jar!/:2.5.1]
+	at org.springframework.data.jpa.repository.query.AbstractJpaQuery.doExecute(AbstractJpaQuery.java:155) ~[spring-data-jpa-2.5.1.jar!/:2.5.1]
+	at org.springframework.data.jpa.repository.query.AbstractJpaQuery.execute(AbstractJpaQuery.java:143) ~[spring-data-jpa-2.5.1.jar!/:2.5.1]
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:137) ~[spring-data-commons-2.5.1.jar!/:2.5.1]
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:121) ~[spring-data-commons-2.5.1.jar!/:2.5.1]
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:159) ~[spring-data-commons-2.5.1.jar!/:2.5.1]
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:138) ~[spring-data-commons-2.5.1.jar!/:2.5.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.data.projection.DefaultMethodInvokingMethodInterceptor.invoke(DefaultMethodInvokingMethodInterceptor.java:80) ~[spring-data-commons-2.5.1.jar!/:2.5.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:388) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.7.jar!/:5.3.7]
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137) ~[spring-tx-5.3.7.jar!/:5.3.7]
+	... 90 common frames omitted
+Caused by: org.hibernate.exception.GenericJDBCException: could not extract ResultSet
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:47) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:113) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:99) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:67) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.loader.Loader.getResultSet(Loader.java:2303) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:2056) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:2018) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.loader.Loader.doQuery(Loader.java:948) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.loader.Loader.doQueryAndInitializeNonLazyCollections(Loader.java:349) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.loader.Loader.doList(Loader.java:2849) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.loader.Loader.doList(Loader.java:2831) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.loader.Loader.listIgnoreQueryCache(Loader.java:2663) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.loader.Loader.list(Loader.java:2658) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.loader.hql.QueryLoader.list(QueryLoader.java:506) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.hql.internal.ast.QueryTranslatorImpl.list(QueryTranslatorImpl.java:400) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.engine.query.spi.HQLQueryPlan.performList(HQLQueryPlan.java:219) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.internal.SessionImpl.list(SessionImpl.java:1414) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.query.internal.AbstractProducedQuery.doList(AbstractProducedQuery.java:1636) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	at org.hibernate.query.internal.AbstractProducedQuery.list(AbstractProducedQuery.java:1604) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	... 107 common frames omitted
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: General error: "java.lang.NullPointerException"; SQL statement:
+select search0_.PID as pid1_17_0_, myincludes1_.PID as pid1_18_1_, search0_.CREATED as created2_17_0_, search0_.SEARCH_DELETED as search_d3_17_0_, search0_.EXPIRY_OR_NULL as expiry_o4_17_0_, search0_.FAILURE_CODE as failure_5_17_0_, search0_.FAILURE_MESSAGE as failure_6_17_0_, search0_.LAST_UPDATED_HIGH as last_upd7_17_0_, search0_.LAST_UPDATED_LOW as last_upd8_17_0_, search0_.NUM_BLOCKED as num_bloc9_17_0_, search0_.NUM_FOUND as num_fou10_17_0_, search0_.PREFERRED_PAGE_SIZE as preferr11_17_0_, search0_.RESOURCE_ID as resourc12_17_0_, search0_.RESOURCE_TYPE as resourc13_17_0_, search0_.SEARCH_PARAM_MAP as search_14_17_0_, search0_.SEARCH_QUERY_STRING as search_15_17_0_, search0_.SEARCH_QUERY_STRING_HASH as search_16_17_0_, search0_.SEARCH_TYPE as search_17_17_0_, search0_.SEARCH_STATUS as search_18_17_0_, search0_.TOTAL_COUNT as total_c19_17_0_, search0_.SEARCH_UUID as search_20_17_0_, search0_.OPTLOCK_VERSION as optlock21_17_0_, myincludes1_.SEARCH_INCLUDE as search_i2_18_1_, myincludes1_.INC_RECURSE as inc_recu3_18_1_, myincludes1_.REVINCLUDE as revinclu4_18_1_, myincludes1_.SEARCH_PID as search_p5_18_1_, myincludes1_.SEARCH_PID as search_p5_18_0__, myincludes1_.PID as pid1_18_0__ from HFJ_SEARCH search0_ left outer join HFJ_SEARCH_INCLUDE myincludes1_ on search0_.PID=myincludes1_.SEARCH_PID where search0_.SEARCH_UUID=? [50000-200]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:505) ~[h2-1.4.200.jar!/:na]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:429) ~[h2-1.4.200.jar!/:na]
+	at org.h2.message.DbException.get(DbException.java:194) ~[h2-1.4.200.jar!/:na]
+	at org.h2.message.DbException.convert(DbException.java:347) ~[h2-1.4.200.jar!/:na]
+	at org.h2.command.Command.executeQuery(Command.java:212) ~[h2-1.4.200.jar!/:na]
+	at org.h2.jdbc.JdbcPreparedStatement.executeQuery(JdbcPreparedStatement.java:114) ~[h2-1.4.200.jar!/:na]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52) ~[HikariCP-4.0.3.jar!/:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java) ~[HikariCP-4.0.3.jar!/:na]
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.extract(ResultSetReturnImpl.java:57) ~[hibernate-core-5.4.31.Final.jar!/:5.4.31.Final]
+	... 122 common frames omitted
+Caused by: java.lang.NullPointerException: null
+	at org.h2.mvstore.db.LobStorageMap.copyLob(LobStorageMap.java:259) ~[h2-1.4.200.jar!/:na]
+	at org.h2.value.ValueLobDb.copyToResult(ValueLobDb.java:557) ~[h2-1.4.200.jar!/:na]
+	at org.h2.value.ValueLobDb.copyToResult(ValueLobDb.java:41) ~[h2-1.4.200.jar!/:na]
+	at org.h2.result.LocalResultImpl.cloneLobs(LocalResultImpl.java:289) ~[h2-1.4.200.jar!/:na]
+	at org.h2.result.LocalResultImpl.addRow(LocalResultImpl.java:325) ~[h2-1.4.200.jar!/:na]
+	at org.h2.command.dml.Select.queryFlat(Select.java:739) ~[h2-1.4.200.jar!/:na]
+	at org.h2.command.dml.Select.queryWithoutCache(Select.java:844) ~[h2-1.4.200.jar!/:na]
+	at org.h2.command.dml.Query.queryWithoutCacheLazyCheck(Query.java:201) ~[h2-1.4.200.jar!/:na]
+	at org.h2.command.dml.Query.query(Query.java:489) ~[h2-1.4.200.jar!/:na]
+	at org.h2.command.dml.Query.query(Query.java:451) ~[h2-1.4.200.jar!/:na]
+	at org.h2.command.CommandContainer.query(CommandContainer.java:285) ~[h2-1.4.200.jar!/:na]
+	at org.h2.command.Command.executeQuery(Command.java:195) ~[h2-1.4.200.jar!/:na]
+	... 126 common frames omitted
+
+

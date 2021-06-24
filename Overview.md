@@ -22,7 +22,14 @@ If you want to have complete information regarding the interactions used by the 
 
 ## Transactions
 
-Except for the `AuditEvent` resource that only handles  `Find AuditEvent` transaction, all other resources support two transactions.
+Except for the `AuditEvent` resource that only handles `Find AuditEvent` transaction, all other resources support two transactions.
+
+To get the full list of supported transactions use the metadata endpoint:
+
+```bash
+curl --request GET \
+  --url http://localhost:8888/fhir-bridge/fhir/metadata
+```
 
 ### Provide [type]
 
@@ -46,3 +53,4 @@ This transaction relies on the following FHIR RESTful interactions:
 ### Examples
 
 A Postman Collection that contains some examples for each resources and trancatoions is available in `./config/postman/fhir-bridge.postman_collection.json`
+
