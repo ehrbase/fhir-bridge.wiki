@@ -23,11 +23,14 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 | Key | Default Value | Description |
 | --- | ------------- | ----------- |
 | `fhir-bridge.ehrbase.base-url` | `http://localhost:8080/ehrbase/rest/openehr/v1/` | Base URL of the EHRbase instance. |
-| `fhir-bridge.ehrbase.security.type` |  `basic` | The authentication type of the EHRbase instance: `basic`, `none` |
-| `fhir-bridge.ehrbase.security.user` |  `myuser` | Login user of EHRbase. |
-| `fhir-bridge.ehrbase.security.password` |  `myPassword432` | Login password of EHRbase. |
-| `fhir-bridge.ehrbase.security.admin-user` |  `myadmin` | Login admin user of EHRbase. |
-| `fhir-bridge.ehrbase.security.admin-password` |  `mySuperAwesomePassword123` | Login admin password of EHRbase. |
+| `fhir-bridge.ehrbase.security.type` |  `basic` | The authentication type of the EHRbase instance: `none`, `basic`, `oauth2` |
+| `fhir-bridge.ehrbase.security.oath2.client-id` |  | Client Id assigned to the FHIR Bridge. |
+| `fhir-bridge.ehrbase.security.oath2.client-secret` |  | Client secret assigned to the FHIR Bridge. |
+| `fhir-bridge.ehrbase.security.oath2.token-url` |  | Token endpoint url to request an access token. |
+| `fhir-bridge.ehrbase.security.user.name` |  `myuser` | Login user of EHRbase. |
+| `fhir-bridge.ehrbase.security.user.password` |  `myPassword432` | Login password of EHRbase. |
+| `fhir-bridge.ehrbase.security.user.admin-name` |  `myadmin` | Login admin user of EHRbase. |
+| `fhir-bridge.ehrbase.security.user.admin-password` |  `mySuperAwesomePassword123` | Login admin password of EHRbase. |
 | `fhir-bridge.ehrbase.template.prefix` |  `classpath:/opt/` | Location of the openEHR templates |
 | `fhir-bridge.ehrbase.template.force-update` |  `false` | Wether existing templates have to be updated during application startup.<br/>***This requires to have the Admin API enabled on EHRbase***. |
 
