@@ -28,10 +28,10 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 
 | Key | Default Value | Description |
 | --- | ------------- | ----------- |
-| `fhir-bridge.mode.allow-credential` | `false` | Whether credentials are supported. |
-| `fhir-bridge.cors.allowed-headers` |  `'*'` | Comma-separated list of headers to allow in a request. Default all. |
-| `fhir-bridge.cors.allowed-methods` | `'*'` | Comma-separated list of methods to allow. Default all. |
-| `fhir-bridge.cors.allowed-origins` | `'*'` | Comma-separated list of origins to allow. Default all. |
+| `fhir-bridge.xds.hostname` | `localhost` | Whether credentials are supported. |
+| `fhir-bridge.xds.port` |  `9999` | port of the xds endpoint |
+| `fhir-bridge.cors.context-path` | `/ihe-mock-server/services/iti41` | context of the iti41 service|
+
 
 
 ### openEHR Properties
