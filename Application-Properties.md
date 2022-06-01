@@ -11,6 +11,18 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 | `fhir-bridge.cors.allowed-methods` | `'*'` | Comma-separated list of methods to allow. Default all. |
 | `fhir-bridge.cors.allowed-origins` | `'*'` | Comma-separated list of origins to allow. Default all. |
 
+
+
+### mode Properties
+
+| Key | Default Value | Description |
+| --- | ------------- | ----------- |
+| `fhir-bridge.cors.allow-credential` | `false` | Whether credentials are supported. |
+| `fhir-bridge.cors.allowed-headers` |  `'*'` | Comma-separated list of headers to allow in a request. Default all. |
+| `fhir-bridge.cors.allowed-methods` | `'*'` | Comma-separated list of methods to allow. Default all. |
+| `fhir-bridge.cors.allowed-origins` | `'*'` | Comma-separated list of origins to allow. Default all. |
+
+
 ### Debug Properties
 
 | Key | Default Value | Description |
@@ -18,21 +30,21 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 | `fhir-bridge.debug.enabled` | `false` | Enable debug. |
 | `fhir-bridge.debug.mapping-output-directory` |  `${java.io.tmpdir}/mappings` | Location of the output mapping file. |
 
-### EHRbase Properties
+### openEHR Properties
 
 | Key | Default Value | Description |
 | --- | ------------- | ----------- |
-| `fhir-bridge.ehrbase.base-url` | `http://localhost:8080/ehrbase/rest/openehr/v1/` | Base URL of the EHRbase instance. |
-| `fhir-bridge.ehrbase.security.type` |  `basic` | The authentication type of the EHRbase instance: `none`, `basic`, `oauth2` |
-| `fhir-bridge.ehrbase.security.oath2.client-id` |  | Client Id assigned to the FHIR Bridge. |
-| `fhir-bridge.ehrbase.security.oath2.client-secret` |  | Client secret assigned to the FHIR Bridge. |
-| `fhir-bridge.ehrbase.security.oath2.token-url` |  | Token endpoint url to request an access token. |
-| `fhir-bridge.ehrbase.security.user.name` |  `myuser` | Login user of EHRbase. |
-| `fhir-bridge.ehrbase.security.user.password` |  `myPassword432` | Login password of EHRbase. |
-| `fhir-bridge.ehrbase.security.user.admin-name` |  `myadmin` | Login admin user of EHRbase. |
-| `fhir-bridge.ehrbase.security.user.admin-password` |  `mySuperAwesomePassword123` | Login admin password of EHRbase. |
-| `fhir-bridge.ehrbase.template.prefix` |  `classpath:/opt/` | Location of the openEHR templates |
-| `fhir-bridge.ehrbase.template.force-update` |  `false` | Wether existing templates have to be updated during application startup.<br/>***This requires to have the Admin API enabled on EHRbase***. |
+| `fhir-bridge.openehr.base-url` | `http://localhost:8080/ehrbase/rest/openehr/v1/` | Base URL of the openehr instance. |
+| `fhir-bridge.openehr.security.type` |  `basic` | The authentication type of the openehr instance: `none`, `basic`, `oauth2` |
+| `fhir-bridge.openehr.security.oath2.client-id` |  | Client Id assigned to the FHIR Bridge. |
+| `fhir-bridge.openehr.security.oath2.client-secret` |  | Client secret assigned to the FHIR Bridge. |
+| `fhir-bridge.openehr.security.oath2.token-url` |  | Token endpoint url to request an access token. |
+| `fhir-bridge.openehr.security.user.name` |  `myuser` | Login user of openehr. |
+| `fhir-bridge.openehr.security.user.password` |  `myPassword432` | Login password of openehr. |
+| `fhir-bridge.openehr.security.user.admin-name` |  `myadmin` | Login admin user of openehr. |
+| `fhir-bridge.openehr.security.user.admin-password` |  `mySuperAwesomePassword123` | Login admin password of openehr. |
+| `fhir-bridge.openehr.template.prefix` |  `classpath:/opt/` | Location of the openEHR templates |
+| `fhir-bridge.openehr.template.force-update` |  `false` | Wether existing templates have to be updated during application startup.<br/>***This requires to have the Admin API enabled on openehr***. |
 
 ### FHIR Properties
 
