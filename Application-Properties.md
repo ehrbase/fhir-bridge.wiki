@@ -22,7 +22,7 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 
 | Key | Default Value | Description |
 | --- | ------------- | ----------- |
-| `fhir-bridge.mode` | `openehr` | How composition should be send either directly to an openEHR platform or via ITI41 mode: `openehr`, `xds`|
+| `fhir-bridge.mode` | `openehr` | How composition should be send either directly to an openEHR platform or via ITI41 mode: `openehr`, `xds`. If xds is used only ITI41 properties need to be define same goes for openehr mode.|
 
 ### ITI41 properties
 
