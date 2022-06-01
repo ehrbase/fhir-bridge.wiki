@@ -28,7 +28,7 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 
 | Key | Default Value | Description |
 | --- | ------------- | ----------- |
-| `fhir-bridge.xds.hostname` | `localhost` | Whether credentials are supported. |
+| `fhir-bridge.xds.hostname` | `localhost` | Base url of the xds instance |
 | `fhir-bridge.xds.port` |  `9999` | port of the xds endpoint |
 | `fhir-bridge.cors.context-path` | `/ihe-mock-server/services/iti41` | context of the iti41 service|
 
