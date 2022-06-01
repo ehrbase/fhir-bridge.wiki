@@ -11,24 +11,28 @@ The FHIR Bridge is built on top of several frameworks including Spring Boot, HAP
 | `fhir-bridge.cors.allowed-methods` | `'*'` | Comma-separated list of methods to allow. Default all. |
 | `fhir-bridge.cors.allowed-origins` | `'*'` | Comma-separated list of origins to allow. Default all. |
 
-
-
-### mode Properties
-
-| Key | Default Value | Description |
-| --- | ------------- | ----------- |
-| `fhir-bridge.cors.allow-credential` | `false` | Whether credentials are supported. |
-| `fhir-bridge.cors.allowed-headers` |  `'*'` | Comma-separated list of headers to allow in a request. Default all. |
-| `fhir-bridge.cors.allowed-methods` | `'*'` | Comma-separated list of methods to allow. Default all. |
-| `fhir-bridge.cors.allowed-origins` | `'*'` | Comma-separated list of origins to allow. Default all. |
-
-
 ### Debug Properties
 
 | Key | Default Value | Description |
 | --- | ------------- | ----------- |
 | `fhir-bridge.debug.enabled` | `false` | Enable debug. |
 | `fhir-bridge.debug.mapping-output-directory` |  `${java.io.tmpdir}/mappings` | Location of the output mapping file. |
+
+### mode Properties
+
+| Key | Default Value | Description |
+| --- | ------------- | ----------- |
+| `fhir-bridge.mode` | `openehr` | How composition should be send either directly to an openEHR platform or via ITI41 mode: `openehr`, `xds`|
+
+### ITI41 properties
+
+| Key | Default Value | Description |
+| --- | ------------- | ----------- |
+| `fhir-bridge.mode.allow-credential` | `false` | Whether credentials are supported. |
+| `fhir-bridge.cors.allowed-headers` |  `'*'` | Comma-separated list of headers to allow in a request. Default all. |
+| `fhir-bridge.cors.allowed-methods` | `'*'` | Comma-separated list of methods to allow. Default all. |
+| `fhir-bridge.cors.allowed-origins` | `'*'` | Comma-separated list of origins to allow. Default all. |
+
 
 ### openEHR Properties
 
